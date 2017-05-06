@@ -2,6 +2,16 @@ This course is under development.
 
 [ffmpeg documentation](https://ffmpeg.org/ffmpeg.html)
 
+ffmpeg processing steps:
+
+|     input    | component |    output    |
+|--------------|-----------|--------------|
+| input file   | demuxer   | encoded data |
+| encoded data | decoder   | raw data     |
+| raw data     | filter    | raw data     |
+| raw data     | encoder   | encoded data |
+| encoded data | muxer     | output file  |
+
 ~~~
 # add '-hide_banner' to the following commands to omit basic info
 
