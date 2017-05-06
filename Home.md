@@ -18,6 +18,8 @@ input file
     | demuxer
     |
 encoded data
+    | decoder
+raw data
 ~~~
 
 ~~~
