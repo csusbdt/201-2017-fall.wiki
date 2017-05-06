@@ -3,6 +3,8 @@ This course is under development.
 [ffmpeg documentation](https://ffmpeg.org/ffmpeg.html)
 
 ~~~
+# add '-hide_banner' to the following commands to omit basic info
+
 ffmpeg -filters         # display list of available filters
 ffmpeg -h filter=fade   # display information about the filter named 'fade'
 
