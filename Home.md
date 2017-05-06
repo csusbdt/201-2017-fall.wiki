@@ -30,8 +30,6 @@ Global option `-y` means overwrite output files without asking.
 
 ffmpeg help system:
 
-(Add `-hide_banner` to the following commands to omit basic info.)
-
 ~~~
 ffmpeg -filters         # display list of available filters
 ffmpeg -h filter=fade   # display information about the filter named 'fade'
