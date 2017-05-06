@@ -4,14 +4,6 @@ This course is under development.
 
 ffmpeg processing steps:
 
-|     input    | component |    output    |
-|--------------|-----------|--------------|
-| input file   | demuxer   | encoded data |
-| encoded data | decoder   | raw data     |
-| raw data     | filter    | raw data     |
-| raw data     | encoder   | encoded data |
-| encoded data | muxer     | output file  |
-
 ~~~
 input file ---> encoded data ---> raw data ---> raw data ---> encoded data ---> output file
             |                 |             |             |                 |
