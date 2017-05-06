@@ -6,6 +6,10 @@ This course is under development.
 ffmpeg -filters         # display list of available filters
 ffmpeg -h filter=fade   # display information about the filter named 'fade'
 
+ffmpeg -formats         # display list of file formats
+ffmpeg -h muxer=wav     # display information about the muxer named 'wav'
+ffmpeg -h demuxer=wav   # display information about the demuxer named 'wav'
+
 ffmpeg -decoders        # display list of available decoders
 ffmpeg -h decoder=h264  # display information about the decoder named 'h264'
 
