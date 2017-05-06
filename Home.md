@@ -10,9 +10,9 @@ ffmpeg -formats         # display list of file formats
 ffmpeg -h muxer=wav     # display information about the muxer named 'wav'
 ffmpeg -h demuxer=wav   # display information about the demuxer named 'wav'
 
+ffmpeg -codecs          # display list of available codecs (coders and decoders)
 ffmpeg -decoders        # display list of available decoders
 ffmpeg -h decoder=h264  # display information about the decoder named 'h264'
-
 ffmpeg -encoders        # display list of available encoders
 ffmpeg -h encoder=h264  # display information about the encoder named 'h264'
 ~~~
