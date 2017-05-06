@@ -23,9 +23,8 @@ raw data
 ~~~
 
 ~~~
+         demuxer           decoder        filter       encoder            muxer
 input file ---> encoded data ---> raw data ---> raw data ---> encoded data ---> output file
-
-         demuxer
 ~~~
 
 ~~~
