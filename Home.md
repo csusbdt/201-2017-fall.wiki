@@ -23,9 +23,9 @@ raw data
 ~~~
 
 ~~~
-input file ----> encoded data ----> raw data ----> raw data ----> encoded data ----> output file 
-             |
-          demuxer
+input file ---> encoded data ---> raw data ---> raw data ---> encoded data ---> output file
+
+         demuxer
 ~~~
 
 ~~~
