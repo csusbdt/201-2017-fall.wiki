@@ -23,6 +23,12 @@ raw data
 ~~~
 
 ~~~
+input file ----> encoded data ----> raw data ----> raw data ----> encoded data ----> output file 
+             |
+          demuxer
+~~~
+
+~~~
 # add '-hide_banner' to the following commands to omit basic info
 
 ffmpeg -filters         # display list of available filters
