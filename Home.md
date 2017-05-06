@@ -13,18 +13,9 @@ ffmpeg processing steps:
 | encoded data | muxer     | output file  |
 
 ~~~
-input file
-    |
-    | demuxer
-    |
-encoded data
-    | decoder
-raw data
-~~~
-
-~~~
-         demuxer           decoder        filter       encoder            muxer
 input file ---> encoded data ---> raw data ---> raw data ---> encoded data ---> output file
+            |                 |             |             |                 |
+         demuxer           decoder        filter       encoder            muxer
 ~~~
 
 ~~~
