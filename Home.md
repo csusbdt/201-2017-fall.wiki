@@ -21,6 +21,13 @@ ffmpeg [global options]                        \
        ... other output files                  \
 ~~~
 
+Useful global options:
+
+Global option `-hide_banner` suppresses the display of build settings.
+
+Global option `-y` means overwrite output files without asking.
+
+
 ffmpeg help system:
 
 (Add `-hide_banner` to the following commands to omit basic info.)
