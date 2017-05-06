@@ -10,9 +10,22 @@ input file ---> encoded data ---> raw data ---> raw data ---> encoded data ---> 
          demuxer           decoder        filter       encoder            muxer
 ~~~
 
-~~~
-# add '-hide_banner' to the following commands to omit basic info
+ffmpeg command line:
 
+~~~
+ffmpeg [global options]                        \
+       [input file 1 options] -i input_file_1  \
+       [input file 2 options] -i input_file_2  \
+       ... other input files                   \
+       [output file options] output_file       \
+       ... other output files                  \
+~~~
+
+ffmpeg help system:
+
+(Add `-hide_banner` to the following commands to omit basic info.)
+
+~~~
 ffmpeg -filters         # display list of available filters
 ffmpeg -h filter=fade   # display information about the filter named 'fade'
 
