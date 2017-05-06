@@ -13,6 +13,14 @@ ffmpeg processing steps:
 | encoded data | muxer     | output file  |
 
 ~~~
+input file
+    |
+    | demuxer
+    |
+encoded data
+~~~
+
+~~~
 # add '-hide_banner' to the following commands to omit basic info
 
 ffmpeg -filters         # display list of available filters
