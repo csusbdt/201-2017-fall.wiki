@@ -14,8 +14,8 @@ ffmpeg command line:
 
 ~~~
 ffmpeg [global options]                        \
+       [input file 0 options] -i input_file_0  \
        [input file 1 options] -i input_file_1  \
-       [input file 2 options] -i input_file_2  \
        ... other input files                   \
        [output file options] output_file       \
        ... other output files                  \
@@ -26,7 +26,6 @@ Useful global options:
 Global option `-hide_banner` suppresses the display of build settings.
 
 Global option `-y` means overwrite output files without asking.
-
 
 ffmpeg help system:
 
@@ -44,3 +43,11 @@ ffmpeg -encoders        # display list of available encoders
 ffmpeg -h decoder=h264  # display information about the decoder named 'h264'
 ffmpeg -h encoder=h264  # display information about the encoder named 'h264'
 ~~~
+
+Example of the map option:
+
+~~~
+ffmpeg -i input.mov -i input.wav -map 0:v -map 1:a output.mov
+~~~
+
+Use `-t seconds` to limit duration.
