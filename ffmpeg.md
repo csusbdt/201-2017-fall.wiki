@@ -27,7 +27,7 @@ Global option `-hide_banner` suppresses the display of build settings.
 
 Global option `-y` means overwrite output files without asking.
 
-## ffmpeg help system
+## Help system
 
 ~~~
 ffmpeg -filters         # display list of available filters
