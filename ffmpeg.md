@@ -2,7 +2,7 @@
 
 * [ffmpeg documentation](https://ffmpeg.org/ffmpeg.html)
 
-## ffmpeg processing steps
+## Processing steps
 
 ~~~
 input file ---> encoded data ---> raw data ---> raw data ---> encoded data ---> output file
@@ -10,7 +10,7 @@ input file ---> encoded data ---> raw data ---> raw data ---> encoded data ---> 
          demuxer           decoder        filter       encoder            muxer
 ~~~
 
-## ffmpeg command line syntax
+## Command line syntax
 
 ~~~
 ffmpeg [global options]                        \
