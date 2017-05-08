@@ -1,7 +1,8 @@
+## References
 
-[ffmpeg documentation](https://ffmpeg.org/ffmpeg.html)
+* [ffmpeg documentation](https://ffmpeg.org/ffmpeg.html)
 
-ffmpeg processing steps:
+## ffmpeg processing steps
 
 ~~~
 input file ---> encoded data ---> raw data ---> raw data ---> encoded data ---> output file
@@ -9,7 +10,7 @@ input file ---> encoded data ---> raw data ---> raw data ---> encoded data ---> 
          demuxer           decoder        filter       encoder            muxer
 ~~~
 
-ffmpeg command line:
+## ffmpeg command line syntax
 
 ~~~
 ffmpeg [global options]                        \
@@ -20,13 +21,13 @@ ffmpeg [global options]                        \
        ... other output files                  \
 ~~~
 
-Useful global options:
+## Useful global options
 
 Global option `-hide_banner` suppresses the display of build settings.
 
 Global option `-y` means overwrite output files without asking.
 
-ffmpeg help system:
+## ffmpeg help system
 
 ~~~
 ffmpeg -filters         # display list of available filters
@@ -43,10 +44,12 @@ ffmpeg -h decoder=h264  # display information about the decoder named 'h264'
 ffmpeg -h encoder=h264  # display information about the encoder named 'h264'
 ~~~
 
-Example of the map option:
+## Example of the map option
 
 ~~~
 ffmpeg -i input.mov -i input.wav -map 0:v -map 1:a output.mov
 ~~~
+
+## Controlling duration
 
 Use `-t seconds` to limit duration.
