@@ -57,5 +57,24 @@ Use `-t seconds` to limit duration.
 In this course you will experiment with the generation of video.
 You will create a sequence of raw video frames and feed them to an instance of ffmpeg,
 which will compress them using mpeg4 encoding into a playable file.
+Here is the command that we will use:
 
-https://github.com/csusbdt/201-2017-fall/blob/master/gen_video.cpp
+~~~
+        stringstream cmd;
+        cmd << "ffmpeg "           ;
+        cmd << "-y "               ;
+        cmd << "-hide_banner "     ;
+        cmd << "-f rawvideo "      ;
+        cmd << "-pix_fmt rgb24 "   ;
+        cmd << "-s:v 720x480 "     ;
+        cmd << "-r 60 "            ;
+        cmd << "-i - "             ;
+        cmd << "-pix_fmt yuv420p " ;  // to render with Quicktime
+        cmd << "-vcodec mpeg4 "    ;
+        cmd << "-an "              ;  // no audio
+        cmd << "-q:v 5 "           ;  // quality level; 1 <= q <= 32
+        cmd << "output.mp4"        ;
+~~~
+
+See [https://github.com/csusbdt/201-2017-fall/blob/master/gen_video.cpp].
+
