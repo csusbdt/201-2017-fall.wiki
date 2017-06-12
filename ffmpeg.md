@@ -32,8 +32,6 @@ Ffmpeg writes the result into an _output file_, which should be a playable audio
 
 The general command line syntax for running ffmpeg is as follows.
 
-## Command line syntax
-
 ~~~
 ffmpeg [global options]                        \
        [input file 0 options] -i input_file_0  \
