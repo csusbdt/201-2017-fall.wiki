@@ -1,10 +1,7 @@
 ## Overview
 
 Ffmpeg is a free and open source program that enables manipulation of audio-video data.
-
-## References
-
-* [ffmpeg documentation](https://ffmpeg.org/ffmpeg.html)
+See the [ffmpeg documentation](https://ffmpeg.org/ffmpeg.html).
 
 ## Processing steps
 
@@ -41,7 +38,7 @@ ffmpeg [global options]                        \
        ... other output files                  \
 ~~~
 
-## Help system
+You can get some information from ffmpeg using the help system built into it.
 
 ~~~
 ffmpeg -filters         # display list of available filters
@@ -58,15 +55,30 @@ ffmpeg -h decoder=h264  # display information about the decoder named 'h264'
 ffmpeg -h encoder=h264  # display information about the encoder named 'h264'
 ~~~
 
-## Example of the map option
+__map option__
+
+Although we will not use the map option is this course, 
+I want to make a brief note of it here
+in case it's useful to someone at some point.
+The following is an example of the map option.
 
 ~~~
 ffmpeg -i input.mov -i input.wav -map 0:v -map 1:a output.mov
 ~~~
 
-## Controlling duration
+In the above command, the first input file _input.mov_ becomes input _0_
+and the second input file _input.wav_ becomes input _1_.
+These numbers are used by the map option as follows.
 
-Use `-t seconds` to limit duration.
+In the example command, `-map 0:v` means select the video stream from input _0_
+and `-map 1:a` means select the audio stream from input _1_.
+These selected streams are merged into the resulting video file _output.mp4_.
+
+__controlling duration__
+
+It is sometime useful to control the duration of the output.
+This can be done using `-t seconds` to specify the duration.
+This is considered a global option and so can be placed anywhere in the command line.
 
 ## ffmpeg in this course
 
