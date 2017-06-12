@@ -1,14 +1,36 @@
+## Overview
+
+Ffmpeg is a free and open source program that enables manipulation of audio-video data.
+
 ## References
 
 * [ffmpeg documentation](https://ffmpeg.org/ffmpeg.html)
 
 ## Processing steps
 
+The general processing steps carried out by ffmpeg is illustrated as follows.
+
 ~~~
 input file ---> encoded data ---> raw data ---> raw data ---> encoded data ---> output file
             |                 |             |             |                 |
          demuxer           decoder        filter       encoder            muxer
 ~~~
+
+The video and audio data of the input file are separated by a _demuxer_ into separate audio and video streams.
+These streams are still encoded (compressed or otherwise not in a raw video frame format.
+
+A _decoder_ converts the encoded audio and video data into raw data format.
+With audio data, you get a stream of audio samples.  With video data, you get a stream of raw video frames.
+A raw video frame is a sequence of pixel color values.
+
+A _filter_ manipulates the raw data streams in some way.
+For example, the filter could reverse the color values in a video stream or apply some other type of manipulation.
+
+An _encoder_ compresses audio and video streams to reduce space consumption.
+
+Ffmpeg writes the result into an _output file_, which should be a playable audio or video file.
+
+The general command line syntax for running ffmpeg is as follows.
 
 ## Command line syntax
 
