@@ -3,8 +3,6 @@
 Ffmpeg is a free and open source program that enables manipulation of audio-video data.
 See the [ffmpeg documentation](https://ffmpeg.org/ffmpeg.html).
 
-## Processing steps
-
 The general processing steps carried out by ffmpeg is illustrated as follows.
 
 ~~~
