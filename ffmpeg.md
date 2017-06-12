@@ -62,8 +62,13 @@ which will compress them using mpeg4 encoding and format as a playable file.
 Here is the command that we will use:
 
 ~~~
-ffmpeg -y -hide_banner -f rawvideo -pix_fmt rgb24 -s:v 720x480 -r 60 -i - -pix_fmt yuv420p -vcodec mpeg4 -an -q:v 5 output.mp4
+ffmpeg -y -hide_banner \
+       -f rawvideo -pix_fmt rgb24 -s:v 720x480 -r 60 -i - \
+       -pix_fmt yuv420p -vcodec mpeg4 -an -q:v 5 output.mp4
 ~~~
+
+The above three lines are actually interpreted as a single line by the command line processor.
+We do this by including a slash at the end of the line to indicate line continuation.
 
 `-y` tells ffmpeg to run in the background without an application window.
 `-hide_banner` tells ffmpeg not to display general information about ffmpeg.
