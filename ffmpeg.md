@@ -41,12 +41,6 @@ ffmpeg [global options]                        \
        ... other output files                  \
 ~~~
 
-## Useful global options
-
-Global option `-hide_banner` suppresses the display of build settings.
-
-Global option `-y` means overwrite output files without asking.
-
 ## Help system
 
 ~~~
@@ -90,10 +84,18 @@ ffmpeg -y -hide_banner \
 The above three lines are actually interpreted as a single line by the command line processor.
 We do this by including a slash at the end of the line to indicate line continuation.
 
-`-y` tells ffmpeg to run in the background without an application window.
-`-hide_banner` tells ffmpeg not to display general information about ffmpeg.
+`-y` tells ffmpeg to overwrite output files without asking.
 
-`-i -` tells ffmpeg to read input data through its standard input stream; 
+`-hide_banner` suppresses the display of build settings.
+
+The order of command line options are important to ffmpeg.
+`-y and -hide_banner` are global options that can be placed first.
+Non-global options apply to specific streams of data and are placed before the stream is identified.
+
+Normally, `-i` is used to specify the name of an input file to read from
+but in our case, we want ffmpeg to get the input data from its standard input stream.
+We can do this by using a dash `-` instead of a filename.
+So `-i -` tells ffmpeg to read input data through its standard input stream and
 the options __preceding__ `-i -` describe the data.  These options are as follows.
 
 `-f rawvideo` indicates the input data are raw video frames.
