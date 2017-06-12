@@ -58,7 +58,7 @@ Use `-t seconds` to limit duration.
 
 In this course you will experiment with the generation of video.
 You will create a sequence of raw video frames and feed them to an instance of ffmpeg,
-which will compress them using mpeg4 encoding and format as a playable file.
+which will compress them using mpeg4 encoding and output a playable video file named _output.mp4_.
 Here is the command that we will use:
 
 ~~~
