@@ -54,9 +54,11 @@ ffmpeg -i input.mov -i input.wav -map 0:v -map 1:a output.mov
 
 Use `-t seconds` to limit duration.
 
+## ffmpeg in this course
+
 In this course you will experiment with the generation of video.
 You will create a sequence of raw video frames and feed them to an instance of ffmpeg,
-which will compress them using mpeg4 encoding into a playable file.
+which will compress them using mpeg4 encoding and format as a playable file.
 Here is the command that we will use:
 
 ~~~
@@ -67,7 +69,7 @@ ffmpeg -y -hide_banner -f rawvideo -pix_fmt rgb24 -s:v 720x480 -r 60 -i - -pix_f
 `-hide_banner` tells ffmpeg not to display general information about ffmpeg.
 
 `-i -` tells ffmpeg to read input data through its standard input stream; 
-the options preceding `-i -` describe the data.
+the options __preceding__ `-i -` describe the data.  These options are as follows.
 
 `-f rawvideo` indicates the input data are raw video frames.
 
@@ -79,8 +81,21 @@ the first byte being the red value, the second the green value and the third the
 
 `-r 60` specifies the rate in frames per second.
 
+The above options are needed to describe to ffmpeg the data coming in to its standard input stream.
+The options __following__ `-i -` and preceding the output file name `output.mp4` 
+tell ffmpeg how we want the output data structured. These options are as follows.
 
-`-q:v 5` sets the quality level to 5.  Possible quality levels are 1 to 32.
+`-pix_fmt yuv420p ` tells ffmpeg to use the _yuv420p_ color space.
 
-See [https://github.com/csusbdt/201-2017-fall/blob/master/gen_video.cpp].
+`-vcodec mpeg4` tells ffmpeg to compress the output video data using MPEG 4.
 
+`-an` tells ffmpeg not to create an audio channel in the MPEG 4 file.
+
+Mpeg 4 is a lossy compression algorithm.  We need to tell ffmpeg how much loss to tolerate,
+which we do through a quality level. `-q:v 5` sets the quality level to 5.  Possible quality levels are 1 to 32.
+
+The `ouput.mp4` at the end of the command specifies the name to use for the file that ffmpeg writes the mpeg 4
+data into.  If output.mp4 doesn't exist, it is created.  If it does exist, then it is overwritten with new values.
+
+See [https://github.com/csusbdt/201-2017-fall/blob/master/gen_video.cpp] for the use of the above command in a C++ program
+that generates a video with a simple animation.
