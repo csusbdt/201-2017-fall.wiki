@@ -143,5 +143,5 @@ which we do through a quality level. `-q:v 5` sets the quality level to 5.  Poss
 The `ouput.mp4` at the end of the command specifies the name to use for the file that ffmpeg writes the mpeg 4
 data into.  If output.mp4 doesn't exist, it is created.  If it does exist, then it is overwritten with new values.
 
-See [https://github.com/csusbdt/201-2017-fall/blob/master/gen_video.cpp] for the use of the above command in a C++ program
-that generates a video with a simple animation.
+See [gen_video.cpp](https://github.com/csusbdt/201-2017-fall/blob/master/gen_video.cpp) 
+for the use of the above command in a C++ program that generates a video with a simple animation.
