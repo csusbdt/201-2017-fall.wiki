@@ -53,3 +53,9 @@ ffmpeg -i input.mov -i input.wav -map 0:v -map 1:a output.mov
 ## Controlling duration
 
 Use `-t seconds` to limit duration.
+
+In this course you will experiment with the generation of video.
+You will create a sequence of raw video frames and feed them to an instance of ffmpeg,
+which will compress them using mpeg4 encoding into a playable file.
+
+https://github.com/csusbdt/201-2017-fall/blob/master/gen_video.cpp
