@@ -64,6 +64,21 @@ ffmpeg -y -hide_banner -f rawvideo -pix_fmt rgb24 -s:v 720x480 -r 60 -i - -pix_f
 ~~~
 
 `-y` tells ffmpeg to run in the background without an application window.
+`-hide_banner` tells ffmpeg not to display general information about ffmpeg.
+
+`-i -` tells ffmpeg to read input data through its standard input stream; 
+the options preceding `-i -` describe the data.
+
+`-f rawvideo` indicates the input data are raw video frames.
+
+`-pix_fmt rgb24` indicates the input data are 24-bit RGB values.
+So the value of each pixel in the video frame is specified with 3 bytes,
+the first byte being the red value, the second the green value and the third the blue value.
+
+`-s:v 720x480` specifies the dimensions of the video frame.
+
+`-r 60` specifies the rate in frames per second.
+
 
 `-q:v 5` sets the quality level to 5.  Possible quality levels are 1 to 32.
 
