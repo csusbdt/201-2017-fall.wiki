@@ -74,6 +74,13 @@ In the example command, `-map 0:v` means select the video stream from input _0_
 and `-map 1:a` means select the audio stream from input _1_.
 These selected streams are merged into the resulting video file _output.mp4_.
 
+The following example extracts the audio stream from _beethovan.mp4_
+and the video stream from _mandlebrot.mp4_ and then merges them into _output.mp4_.
+
+~~~
+ffmpeg -i beethovan.mp4 -i mandlebrot.mp4 -map 0:a -map 1:v output.mp4
+~~~
+
 __controlling duration__
 
 It is sometime useful to control the duration of the output.
