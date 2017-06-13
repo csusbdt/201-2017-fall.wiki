@@ -1,6 +1,6 @@
 ## Overview
 
-Ffmpeg is a free and open source program that enables manipulation of audio-video data.
+Ffmpeg is a free and open source program that enables manipulation of video and audio data.
 See the [ffmpeg documentation](https://ffmpeg.org/ffmpeg.html).
 
 The general processing steps carried out by ffmpeg is illustrated as follows.
@@ -11,19 +11,19 @@ input file ---> encoded data ---> raw data ---> raw data ---> encoded data ---> 
          demuxer           decoder        filter       encoder            muxer
 ~~~
 
-The video and audio data of the input file are separated by a _demuxer_ into separate audio and video streams.
-These streams are still encoded (compressed or otherwise not in a raw video frame format.
+The video and audio data within the input file are separated by a _demuxer_ into separate audio and video streams.
+These streams are still encoded, which means they are compressed or otherwise not in a raw video frame format.
 
-A _decoder_ converts the encoded audio and video data into raw data format.
-With audio data, you get a stream of audio samples.  With video data, you get a stream of raw video frames.
-A raw video frame is a sequence of pixel color values.
+A _decoder_ decodes the encoded audio and video data into raw data format.
+With audio data, you get a stream of audio samples. 
+With video data, you get a stream of raw video frames, which is a sequence of pixel color values.
 
 A _filter_ manipulates the raw data streams in some way.
-For example, the filter could reverse the color values in a video stream or apply some other type of manipulation.
+For example, the filter could embed text in the video or reverse the color values or apply some other type of manipulation.
 
-An _encoder_ compresses audio and video streams to reduce space consumption.
+An _encoder_ encodes the raw audio and video streams into a compressed format to reduce space consumption.
 
-Ffmpeg writes the result into an _output file_, which should be a playable audio or video file.
+Then, ffmpeg writes the result into an _output file_, which should be a playable audio or video file.
 
 The general command line syntax for running ffmpeg is as follows.
 
@@ -37,6 +37,8 @@ ffmpeg [global options]                        \
 ~~~
 
 You can get some information from ffmpeg using the help system built into it.
+The following shows how to make ffmpeg display information about the different
+filters, muxers, demuxers, decoders, and encoders to which it has access.
 
 ~~~
 ffmpeg -filters         # display list of available filters
@@ -89,8 +91,8 @@ This is considered a global option and so can be placed anywhere in the command 
 
 In this course we will experiment with the generation of video.
 We will create a sequence of raw video frames and feed them to an instance of ffmpeg,
-which will compress them using mpeg4 encoding and output a playable video file named _output.mp4_.
-Here is the command that we will use:
+which will compress them using the MPEG4 encoding and output a playable video file named _output.mp4_.
+Here is the command that we will use for this purpose:
 
 ~~~
 ffmpeg -y -hide_banner \
@@ -98,8 +100,8 @@ ffmpeg -y -hide_banner \
        -pix_fmt yuv420p -vcodec mpeg4 -an -q:v 5 output.mp4
 ~~~
 
-The above three lines are actually interpreted as a single line by the command line processor.
-We do this by including a slash at the end of the line to indicate line continuation.
+The above three lines are actually interpreted as a single line by the command line processor
+because a slash at the end of a line means the command continues onto the next line.
 
 `-y` tells ffmpeg to overwrite output files without asking.
 
