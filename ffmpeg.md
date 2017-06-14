@@ -145,3 +145,9 @@ data into.  If output.mp4 doesn't exist, it is created.  If it does exist, then 
 
 See [gen_video.cpp](https://github.com/csusbdt/201-2017-fall/blob/master/gen_video.cpp) 
 for the use of the above command in a C++ program that generates a video with a simple animation.
+The following are possible experiments that can be developed from gen_video.cpp.
+
+* Read in an image and add it to the video.
+* Develop a means to render text in the video. (Can be done with a bitmap font.)
+* Develop an Image class that allows multiple images to be read in from the file system and used in creation of the video.  
+
