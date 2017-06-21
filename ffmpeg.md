@@ -149,5 +149,5 @@ The following are possible experiments that can be developed from gen_video.cpp.
 
 * Read in an image and add it to the video.
 * Develop a means to render text in the video. (Can be done with a bitmap font.)
-* Develop an Image class that allows multiple images to be read in from the file system and used in creation of the video.  
+* Develop an Image class that can be used to load and store image data from the file system.
 
