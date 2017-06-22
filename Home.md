@@ -15,10 +15,3 @@ _This course is under development._
 |     9   | Dec 1       | [[Application Development]]                 | [[A9 Application Development]] |
 |    10   | Dec 4 (Mon) |                                             |                                |
 |    11   | Dec 8       | Final Exam                                  | [[A10 Final Exam]]             |
-
-
-
-* [[thinking algorithmically]]
-* [[command line]]
-* [[ffmpeg]]
-* [[c++]]
