@@ -1,8 +1,6 @@
-_This course is under development._
-
 | Meeting |    Date     |               Reading/Lecture               |            Activity            | 
 |:-------:|-------------|---------------------------------------------|--------------------------------|
-|     1   | Sep 22      | [[Syllabus]]<br>[[Overview]]                | [[A1 Command Line]]            |
+|     1   | Sep 22      | [[Syllabus]]<br>[[Introduction]]            | [[A1 Command Line]]            |
 |     2   | Sep 29      | [[Basics]]<br>[[Conditions]]<br>[[Streams]] | [[A2 Conditions]]              |
 |     3   | Oct 6       | [[Functions]]                               | [[A3 Functions]]               |
 |     4   | Oct 13      | [[Loops]]<br>[[Constants]]                  | [[A4 Loops]]                   |
