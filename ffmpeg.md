@@ -3,6 +3,17 @@
 Ffmpeg is a free and open source program that enables manipulation of video and audio data.
 See the [ffmpeg documentation](https://ffmpeg.org/ffmpeg.html).
 
+The following command illustrates one way to convert a wav file to an mp3 file.
+
+    ffmpeg -i song.wav song.mp3
+
+As another example, the following resizes a video from 1024x768 (the size of big.mp4) to 256x192
+(the resulting size of small.mp4).
+
+    ffmpeg -i big.mp4  -frame_size 256x192 small.mp4
+
+## Processing steps
+
 The general processing steps carried out by ffmpeg is illustrated as follows.
 
 ~~~
