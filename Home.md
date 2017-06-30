@@ -1,10 +1,10 @@
 | Meeting |    Date     |               Reading/Lecture                       |      Lab Activities/ Quizes    | 
 |:-------:|-------------|-----------------------------------------------------|--------------------------------|
 |     1   | Sep 22      | [[Syllabus]]<br>[[Introduction]]<br>[[Commands]]    | [[Account Setup]]              |
-|     2   | Sep 29      | [[Variables]]<br>[[Data types]]<br>[[Input/Output]] | [[Commands Review]]            |
-|     3   | Oct 6       | [[Conditions]]                                      | [[Conditions]]<br> Quiz(Conditions)   |
-|     4   | Oct 13      | [[Loops]]                                           | [[Code Styling]]               |
-|     5   | Oct 20      | [[Functions]]                                       | [[Scope]]                      |
+|     2   | Sep 29      | [[Variables]]<br>[[Data types]]<br>[[Input/Output]] | [[Command Line Review]]        |
+|     3   | Oct 6       | [[Conditions]]                                      | [[Conditions]]<br> Quiz(Command Line) |
+|     4   | Oct 13      | [[Loops]]                                           | [[Code Styling]]<br>[[Scope]]  |
+|     5   | Oct 20      | [[Functions]]                                       |                                |
 |     6   | Oct 27      | [[Arrays]]                                          | MIDTERM (25%)                  |
 |     7   | Nov 3       | [[Sorting & Searching]]                             |                                |
 |         | Nov 10      | HOLIDAY                                             |                                |
