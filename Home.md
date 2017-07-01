@@ -6,7 +6,7 @@
 |     4   | Oct 13      | [[Loops]]                                            | [[Code Styling]]<br>[[Scope]]  |
 |     5   | Oct 20      | [[Functions]]                                        |                                |
 |     6   | Oct 27      | [[Arrays]]                                           | MIDTERM (25%)                  |
-|     7   | Nov 3       | [[Sorting & Searching]]                              |                                |
+|     7   | Nov 3       | [[Sorting]]<br>[[Searching]]                              |                                |
 |         | Nov 10      | HOLIDAY                                              |                                |
 |     8   | Nov 17      | [[Vectors]]                                          | HOMEWORK DEADLINE by Midnight (15%)  |
 |         | Nov 24      | HOLIDAY                                              |                                |
