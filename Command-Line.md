@@ -10,17 +10,14 @@ Additionally, file systems divide nodes onto directory nodes and file nodes.
 File nodes contain content in the form of 0 or more bits.
 Directory nodes are only references to their children.
 
-1. A file that 
-
-Some files are considered directories, which are special files that contain other files.
-Files that reside in persistent memory such as disk drives, flash memory and DVDs,
+Files that reside in persistent memory such as disk drives, flash memory and DVDs
 maintain their states between system restarts as opposed to volatile memory such as main memory or RAM,
 which lose their states on power down. 
 
 > Type `sudo poweroff` at the command line to power down a system.
 
 The command line interpreter supports the concept of a _current directory_ in the file system.
-This current directory is resolve a location in the file system when a relative path is specified.
+This current directory resolves a location in the file system when a relative path is specified.
 The current directory is not a factor when an absolute path is specified.
 An absolute path is relative to the root directory,
 which is why absolute paths normally start with a leading slash.
