@@ -5,9 +5,12 @@ When keyboards and monitors were first used in the early days of computers, all 
 ## File system
 
 The operating system organizes information into files.
-Some files are considered directories, which are special files that...
+Some files are considered directories, which are special files that contain other files.
+Files that reside in persistent memory such as disk drives, flash memory and DVD
+persist between system restarts as opposed to volatile memory such as main memory or RAM.
+Persistent memory includes spinning .
 
-The main persistent storage med
+The main persistent storage media
 
 The terminal window includes the concept of _current directory_.
 
