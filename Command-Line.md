@@ -6,13 +6,16 @@ When keyboards and monitors were first used in the early days of computers, all 
 
 The operating system organizes information into files.
 Some files are considered directories, which are special files that contain other files.
-Files that reside in persistent memory such as disk drives, flash memory and DVD
-persist between system restarts as opposed to volatile memory such as main memory or RAM.
-Persistent memory includes spinning .
+Files that reside in persistent memory such as disk drives, flash memory and DVDs,
+persist between system restarts as opposed to volatile memory such as main memory or RAM,
+which loses their state when power is turned off.
 
-The main persistent storage media
-
-The terminal window includes the concept of _current directory_.
+The command line interpreter supports the concept of a _current directory_ in the file system.
+This current directory is resolve a location in the file system when a relative path is specified.
+The current directory is not a factor when an absolute path is specified.
+An absolute path is relative to the root directory,
+which is why absolute paths normally start with a leading slash.
+(Question: provei an example of an absolute path that does not start
 
 ## Required commands
 
