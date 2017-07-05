@@ -26,7 +26,7 @@ symbol |                    meaning                       |   example
   ..   | parent directory                                 | cd ..
    ~   | home directory                                   | rm ~/a.out
    $   | dereference symbol                               | $PATH
-   <   | redirect std input to read from file             | ./a.out < infile.txt
+&lt;   | redirect std input to read from file             | ./a.out < infile.txt
    >   | redirect std output to file (replace contents)   | ls > outfile.txt
   >>   | redirect std output to file (append to contents) | ls >> outfile.txt
    *   | wildcard (matches zero or more characters)       | rm *.obj
