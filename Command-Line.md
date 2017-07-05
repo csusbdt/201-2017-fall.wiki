@@ -6,23 +6,30 @@ When keyboards and monitors were first used in the early days of computers, all 
 
 At a minimum, you should learn the following UNIX commands for this course.  Questions on these will appear on the exams.  There are many other important UNIX commands but questions on them will not appear in any exam in this course.
 
-command |        description       |  example
---------|--------------------------|---------------------------
-pwd     | print working directory  | pwd
-cd      | change directory         | cd basics
-cp      | copy file or directory   | cp ex2.cpp ex3.cpp
-mv      | move file or directory   | mv hello.cpp bye.cpp
-rm      | remove file or directory | rm a.out
-mkdir   | make directory           | mkdir basics
-rmdir   | remove directory         | rmdir basics
+command |                  description                 |  example
+--------|----------------------------------------------|---------------------------
+pwd     | print working directory                      | pwd
+ls      | list files and directories                   | ls temp
+cd      | change directory                             | cd ../basics
+cp      | copy file or directory                       | cp ex2.cpp ../a3/ex3.cpp
+mv      | move file or directory (also used to rename) | mv hello.cpp bye.cpp
+rm      | remove file or directory                     | rm a.out
+mkdir   | make directory                               | mkdir basics
+rmdir   | remove directory                             | rmdir basics
+echo    | display something                            | echo $PATH
 
 You also need to know how to use the following special symbols:
 
-symbol |       meaning     | example
--------|-------------------|---------------
-   .   | current directory | ./a.out
-  ..   | parent directory  | cd ..
-   ~   | home directory    | rm ~/a.out
+symbol |                    meaning                       |   example
+-------|--------------------------------------------------|---------------
+   .   | current directory                                | ./a.out
+  ..   | parent directory                                 | cd ..
+   ~   | home directory                                   | rm ~/a.out
+   $   | dereference symbol                               | $PATH
+   <   | redirect std input to read from file             | ./a.out < infile.txt
+   >   | redirect std output to file (replace contents)   | ls > outfile.txt
+  >>   | redirect std output to file (append to contents) | ls >> outfile.txt
+   *   | wildcard (matches zero or more characters)       | rm *.obj
 
 __command completion__
 
