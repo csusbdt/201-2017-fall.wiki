@@ -2,10 +2,18 @@
 
 When keyboards and monitors were first used in the early days of computers, all interaction with the computer was done by typing in characters and reading text displayed on the screen.  There were no mice and no graphics other than characters displayed on the screen.  You can still interact with computers in this way; it is done using a program referred to as a console or terminal window.  It turns out that this old style interface is very useful and frequently used to this day by programmers and system administrators.  This is especially true for Linux systems, which are the predominate operating system for hosting distributed computing resources on the Internet.  For this reason, in this course we will learn how to use the command line interface.
 
+## Data structures
+
+The different ways data is organized in computer memory are called data structures.
+Examples include arrays, stacks, queues, maps, and trees.
+A tree is a collection of nodes where each node contains references to a single parent node
+and zero or more child nodes with the exception of a root node that has no parent.
+
+ADD IMAGE
+
 ## File system
 
-Commonly used file systems organize blocks of information called files into a tree.
-(A tree is a collection of nodes with a single parent and zero or more children with the exception of a root node that has no parent.)
+File systems organize blocks of information called files into a tree.
 Additionally, file systems divide nodes onto directory nodes and file nodes.
 File nodes contain content in the form of 0 or more bits.
 Directory nodes are only references to their children.
