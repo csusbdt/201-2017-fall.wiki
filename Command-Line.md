@@ -7,8 +7,10 @@ When keyboards and monitors were first used in the early days of computers, all 
 The operating system organizes information into files.
 Some files are considered directories, which are special files that contain other files.
 Files that reside in persistent memory such as disk drives, flash memory and DVDs,
-persist between system restarts as opposed to volatile memory such as main memory or RAM,
-which loses their state when power is turned off.
+maintain their states between system restarts as opposed to volatile memory such as main memory or RAM,
+which lose their states on power down. 
+
+> Type `sudo poweroff` at the command line to power down a system.
 
 The command line interpreter supports the concept of a _current directory_ in the file system.
 This current directory is resolve a location in the file system when a relative path is specified.
