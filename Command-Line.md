@@ -20,16 +20,16 @@ echo    | display something                            | echo $PATH
 
 You also need to know how to use the following special symbols:
 
-symbol |                    meaning                       |   example
--------|--------------------------------------------------|---------------
-   .   | current directory                                | ./a.out
-  ..   | parent directory                                 | cd ..
-   ~   | home directory                                   | rm ~/a.out
-   $   | dereference symbol                               | $PATH
-&lt;   | redirect std input to read from file             | ./a.out &lt; infile.txt
-   >   | redirect std output to file (replace contents)   | ls > outfile.txt
-  >>   | redirect std output to file (append to contents) | ls >> outfile.txt
-   *   | wildcard (matches zero or more characters)       | rm *.obj
+ symbol  |                    meaning                       |   example
+---------|--------------------------------------------------|---------------
+   .     | current directory                                | ./a.out
+  ..     | parent directory                                 | cd ..
+   ~     | home directory                                   | rm ~/a.out
+   $     | dereference symbol                               | $PATH
+&lt;     | redirect std input to read from file             | ./a.out &lt; infile.txt
+&gt;     | redirect std output to file (replace contents)   | ls &gt; outfile.txt
+&gt;&gt; | redirect std output to file (append to contents) | ls &gt;&gt; outfile.txt
+   *     | wildcard (matches zero or more characters)       | rm *.obj
 
 __command completion__
 
