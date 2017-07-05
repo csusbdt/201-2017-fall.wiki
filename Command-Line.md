@@ -2,7 +2,16 @@
 
 When keyboards and monitors were first used in the early days of computers, all interaction with the computer was done by typing in characters and reading text displayed on the screen.  There were no mice and no graphics other than characters displayed on the screen.  You can still interact with computers in this way; it is done using a program referred to as a console or terminal window.  It turns out that this old style interface is very useful and frequently used to this day by programmers and system administrators.  This is especially true for Linux systems, which are the predominate operating system for hosting distributed computing resources on the Internet.  For this reason, in this course we will learn how to use the command line interface.
 
-## Learning objectives
+## File system
+
+The operating system organizes information into files.
+Some files are considered directories, which are special files that...
+
+The main persistent storage med
+
+The terminal window includes the concept of _current directory_.
+
+## Required commands
 
 At a minimum, you should learn the following UNIX commands for this course.  Questions on these will appear on the exams.  There are many other important UNIX commands but questions on them will not appear in any exam in this course.
 
@@ -40,7 +49,6 @@ __command history__
 Another helpful feature is called _command history_. This feature allows you to access a record of commands that you previously entered. Use the up and down arrow keys to scroll through the command history. Press enter at any previously entered command to run it again.
 
 ## Compiler
-
 
 This section explains how to write, compile and run a simple C++ console program in your remote Cloud9 workspace. The program is called a _hello program_ because when it runs, it prints _hello_.
 
