@@ -8,8 +8,11 @@ The operating system organizes information into a tree of files.
 
 Def: A tree is a collection of nodes with a parent and zero or more children with the exception of a root node that has no parent.
 
-Inner nodes have no content, their only information being a set of files.
-Inner nodes have zero or more children
+Commonly used file systems organize files in a tree with the added restriction that only leaf nodes contain information content.
+
+Therefore, inner nodes have no content, their only information being references to their children.
+These nodes are called directories or folders.  The leaf nodes are consequently 
+
 
 1. A file that 
 
