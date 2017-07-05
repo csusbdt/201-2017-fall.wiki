@@ -4,7 +4,15 @@ When keyboards and monitors were first used in the early days of computers, all 
 
 ## File system
 
-The operating system organizes information into files.
+The operating system organizes information into a tree of files.
+
+Def: A tree is a collection of nodes with a parent and zero or more children with the exception of a root node that has no parent.
+
+Inner nodes have no content, their only information being a set of files.
+Inner nodes have zero or more children
+
+1. A file that 
+
 Some files are considered directories, which are special files that contain other files.
 Files that reside in persistent memory such as disk drives, flash memory and DVDs,
 maintain their states between system restarts as opposed to volatile memory such as main memory or RAM,
