@@ -4,15 +4,11 @@ When keyboards and monitors were first used in the early days of computers, all 
 
 ## File system
 
-The operating system organizes information into a tree of files.
-
-Def: A tree is a collection of nodes with a parent and zero or more children with the exception of a root node that has no parent.
-
-Commonly used file systems organize files in a tree with the added restriction that only leaf nodes contain information content.
-
-Therefore, inner nodes have no content, their only information being references to their children.
-These nodes are called directories or folders.  The leaf nodes are consequently 
-
+Commonly used file systems organize blocks of information called files into a tree.
+(A tree is a collection of nodes with a single parent and zero or more children with the exception of a root node that has no parent.)
+Additionally, file systems divide nodes onto directory nodes and file nodes.
+File nodes contain content in the form of 0 or more bits.
+Directory nodes are only references to their children.
 
 1. A file that 
 
