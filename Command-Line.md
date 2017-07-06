@@ -6,29 +6,20 @@ When keyboards and monitors were first used in the early days of computers, all 
 
 Computers store data in files.
 There are 2 types of files: files that simply contain references to other files (called directories) and files that contain other types of data.
-These files are stored in persistent memory devices such as disks and flash memory.
-They are organized into a tree structure.
-There is a root node....
+These files are managed by an operating system component called a file system, which organizes the files into a tree structure.
+The root node of the file system tree is a directory referred to as the root directory or root folder.
+(The words _directory_ and _folder_ are interchangeable.)
 
-<s>
-The different ways data is organized in computer memory are called data structures.
-Examples include arrays, stacks, queues, maps, and trees.
-The file system presents 
-A tree is a collection of nodes where each node contains references to a single parent node
-and zero or more child nodes with the exception of a root node that has no parent.
-See [Tree (data structure) on Wikipedia](https://en.wikipedia.org/wiki/Tree_(data_structure))
-for more explanation.
+Files within the file system are identified using pathnames.
+These pathnames resemble addresses in that they specify a path through a hierarchy of containers to get to some desired target.  For example, the City of San Bernardino is in San Bernardino County, which is in California, which is in the United States.  We could write this address as a pathname as follows.
 
-<s>
-File systems organize blocks of data called files into trees
-that include directory nodes and file nodes.
-Directory nodes contain references to their children and do not contain other data.
-File nodes do not contain references to children, contain content in the form of 0 or more bits.
+~~~
+/USA/California/San Bernardino County/San Bernardino City
+~~~
 
-<s>
 Files that reside in persistent memory such as disk drives, flash memory and DVDs
 maintain their states between system restarts as opposed to volatile memory such as main memory or RAM,
-which lose their states on power down. 
+which lose their states when power is turned off.
 
 > Type `sudo poweroff` at the command line to power down a system.
 
