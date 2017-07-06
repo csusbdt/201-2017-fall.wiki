@@ -4,8 +4,16 @@ When keyboards and monitors were first used in the early days of computers, all 
 
 ## File system
 
+Computers store data in files.
+There are 2 types of files: files that simply contain references to other files (called directories) and files that contain other types of data.
+These files are stored in persistent memory devices such as disks and flash memory.
+They are organized into a tree structure.
+There is a root node....
+
+<s>
 The different ways data is organized in computer memory are called data structures.
 Examples include arrays, stacks, queues, maps, and trees.
+The file system presents 
 A tree is a collection of nodes where each node contains references to a single parent node
 and zero or more child nodes with the exception of a root node that has no parent.
 See [Tree (data structure) on Wikipedia](https://en.wikipedia.org/wiki/Tree_(data_structure))
@@ -14,7 +22,8 @@ for more explanation.
 File systems organize blocks of data called files into trees
 that include directory nodes and file nodes.
 Directory nodes contain references to their children and do not contain other data.
-File nodes do not contain references to childrencontain content in the form of 0 or more bits.
+File nodes do not contain references to children, contain content in the form of 0 or more bits.
+</s>
 
 Files that reside in persistent memory such as disk drives, flash memory and DVDs
 maintain their states between system restarts as opposed to volatile memory such as main memory or RAM,
@@ -27,7 +36,7 @@ This current directory resolves a location in the file system when a relative pa
 The current directory is not a factor when an absolute path is specified.
 An absolute path is relative to the root directory,
 which is why absolute paths normally start with a leading slash.
-(Question: provei an example of an absolute path that does not start
+(Challenge: Provide an example of an absolute path that does not start with a slash.)
 
 ## Required commands
 
