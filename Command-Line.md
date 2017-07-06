@@ -19,12 +19,13 @@ and zero or more child nodes with the exception of a root node that has no paren
 See [Tree (data structure) on Wikipedia](https://en.wikipedia.org/wiki/Tree_(data_structure))
 for more explanation.
 
+<s>
 File systems organize blocks of data called files into trees
 that include directory nodes and file nodes.
 Directory nodes contain references to their children and do not contain other data.
 File nodes do not contain references to children, contain content in the form of 0 or more bits.
-</s>
 
+<s>
 Files that reside in persistent memory such as disk drives, flash memory and DVDs
 maintain their states between system restarts as opposed to volatile memory such as main memory or RAM,
 which lose their states on power down. 
