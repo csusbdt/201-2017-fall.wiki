@@ -36,12 +36,28 @@ A similar pathname under Window variants would look as follows.
 C:\Users\fred\main.cpp
 ~~~
 
+## Current directory
+
 The command line interpreter supports the concept of a _current directory_ in the file system.
-This current directory resolves a location in the file system when a relative path is specified.
-The current directory is not a factor when an absolute path is specified.
-An absolute path is relative to the root directory,
-which is why absolute paths normally start with a leading slash.
-(Challenge: Provide an example of an absolute path that does not start with a slash.)
+This current directory is used to resolve a relative pathname to an absolute pathname.
+The following is an example of a relative pathname that is used in a command to list the contents
+of a folder named _temp_ somewhere in the file system.
+
+~~~
+ls temp
+~~~
+
+The command line interpreter uses the current directory in order to determine the location of the
+folder named _temp_.  For example, suppose the current directory is in user fred's home directory,
+then the command `ls temp` would be equivalent to the following.
+
+~~~
+ls /Users/fred/temp
+~~~
+
+__Challenge:__
+Provide an example of an absolute path that does not start with a slash.
+Answer given below.
 
 ## Required commands
 
