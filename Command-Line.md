@@ -48,7 +48,7 @@ ls temp
 ~~~
 
 The command line interpreter uses the current directory in order to determine the location of the
-folder named _temp_.  For example, suppose the current directory is in user fred's home directory,
+folder named _temp_.  For example, suppose the current directory is user fred's home directory,
 then the command `ls temp` would be equivalent to the following.
 
 ~~~
