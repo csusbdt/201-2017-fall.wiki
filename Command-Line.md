@@ -17,6 +17,15 @@ These pathnames resemble addresses in that they specify a path through a hierarc
 /USA/California/San Bernardino County/San Bernardino City
 ~~~
 
+File system pathnames are similar. For example, each user in a system has a home directory.
+Under OS X, the home directory is under another directory named _Users_.
+If your username were _fred_ and you had a file stored in your home directory named _main.cpp_,
+then the pathname to this file would be as follows.
+
+~~~
+/Users/fred/main.cpp
+~~~
+
 Files that reside in persistent memory such as disk drives, flash memory and DVDs
 maintain their states between system restarts as opposed to volatile memory such as main memory or RAM,
 which lose their states when power is turned off.
