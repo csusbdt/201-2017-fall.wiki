@@ -26,11 +26,15 @@ then the pathname to this file would be as follows.
 /Users/fred/main.cpp
 ~~~
 
-Files that reside in persistent memory such as disk drives, flash memory and DVDs
-maintain their states between system restarts as opposed to volatile memory such as main memory or RAM,
-which lose their states when power is turned off.
+> Under OS X, type `ls /Users` at the command line to see a list of home directories.
+> Under a typical setup of Linux, type `ls /home` to see a list of home directories.
 
-> Type `sudo poweroff` at the command line to power down a system.
+The above pathname follows the UNIX syntax used by OS X, Linux, iOS, Android, FreeBSD, Raspbian, etc.
+A similar pathname under Window variants would look as follows.
+
+~~~
+C:\Users\fred\main.cpp
+~~~
 
 The command line interpreter supports the concept of a _current directory_ in the file system.
 This current directory resolves a location in the file system when a relative path is specified.
