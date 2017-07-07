@@ -57,7 +57,7 @@ ls /Users/fred/temp
 
 __Challenge:__
 Provide an example of an absolute path that does not start with a slash.
-Answer given below.
+Answer given below*.
 
 ## Required commands
 
@@ -131,3 +131,5 @@ For the purposes of this course, please name the executable the same name as the
 ~~~
 c++ filename.cpp -o filename
 ~~~
+
+* The pathname appearing in the command `ls ~` is absolute because it does not need to know the current directory to compute the named object, which is the user's home directory in this case.
