@@ -96,41 +96,4 @@ __command history__
 
 Another helpful feature is called _command history_. This feature allows you to access a record of commands that you previously entered. Use the up and down arrow keys to scroll through the command history. Press enter at any previously entered command to run it again.
 
-## Compiler
-
-This section explains how to write, compile and run a simple C++ console program in your remote Cloud9 workspace. The program is called a _hello program_ because when it runs, it prints _hello_.
-
-Create a file named _hello.cpp_ in your Cloud9 workspace and fill it with the following contents.
-
-~~~
-#include <iostream>
-
-using namespace std;
-
-int main(int argc, char * args[]) {
-    cout << "hello\n";
-    return 0;
-}
-~~~
-
-From a Cloud9 terminal window, run the following command to compile _hello.cpp_.
-
-~~~
-c++ hello.cpp
-~~~
-
-The above command generates an executable file named _a.out_. To run this file, issue the following from the command line.
-
-~~~
-./a.out
-~~~
-
-If you want your executable to have a name and not just a.out, you would instead type the code below.
-For the purposes of this course, please name the executable the same name as the filename, 
-but without the .cpp extension.
-
-~~~
-c++ filename.cpp -o filename
-~~~
-
 \* The pathname appearing in the command `ls ~` is absolute because it does not need to know the current directory to compute the named object, which is the user's home directory in this case.
