@@ -126,7 +126,8 @@ The above command generates an executable file named _a.out_. To run this file, 
 ~~~
 
 If you want your executable to have a name and not just a.out, you would instead type the code below.
-For the purposes of this course, please name the executable the same name as the filename, but without the .cpp
+For the purposes of this course, please name the executable the same name as the filename, 
+but without the .cpp extension.
 
 ~~~
 c++ filename.cpp -o filename
