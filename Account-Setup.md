@@ -1,6 +1,7 @@
 ## Learning Objectives of this Assignment
 
 * Learn how to work from the Linux command line.
+* Learn how to use Cloud9 to.
 * Learn a simple approach to compile and run console programs written in C++.
 
 ## Background
