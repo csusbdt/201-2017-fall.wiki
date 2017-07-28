@@ -18,7 +18,7 @@ You will submit your assignments using a [Cloud9](https://c9.io/) workspace.  Yo
    * Access: Private
 * Open the new workspace you created.
 * Click _Share_ in the top right corner.
-* Under the _Invite People_ box, invite csusbdt with _RW_ access.
+* Under the _Invite People_ box, invite csusbdt with _RW_ access.  Ask your TA for their Cloud 9 id and invite them.
 
 ## Learn the Command Line Interface (20 points)
 
