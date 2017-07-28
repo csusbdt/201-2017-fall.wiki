@@ -10,37 +10,17 @@ When keyboards and monitors were first used in the early days of computers, all 
 
 ## Preparation
 
-You will submit your assignments using a [Cloud9](https://c9.io/) workspace.  Your instructor will use your email to send you an invitation to join the _cse201_ team on Cloud9.  When you receive this email, follow the link to create a free [Cloud9](http://c9.io/) account. Then do the following.
+You will submit your assignments using a [Cloud9](https://c9.io/) workspace.  Your instructor will use your email to send you an invitation to join the _csusb_ team on Cloud9.  When you receive this email, follow the link to create a free [Cloud9](http://c9.io/) account. Then do the following.
 
-* Create a new workspace within the _cse201_ team with these options:
+* Create a new workspace inside of the _csusb_ team with these options:
    * Workspace name: cse201
    * Template: Blank
-   * Access: Public
-* Open the new workspace you created
+   * Access: Private
+* Open the new workspace you created.
 * Click _Share_ in the top right corner.
-* Under the _Invite People_ box, invite your TA with _RW_ access.  The TA's Cloud9 id can be found in the course syllabus.
+* Under the _Invite People_ box, invite csusbdt with _RW_ access.
 
 ## Learn the Command Line Interface (20 points)
-
-At a minimum, you should learn the following UNIX commands for this course.  Questions on these will appear on the exams.  There are many other important UNIX commands but questions on them will not appear in any exam in this course.
-
-command |        description       |  example
---------|--------------------------|---------------------------
-pwd     | print working directory  | pwd
-cd      | change directory         | cd basics
-cp      | copy file or directory   | cp ex2.cpp ex3.cpp
-mv      | move file or directory   | mv hello.cpp bye.cpp
-rm      | remove file or directory | rm a.out
-mkdir   | make directory           | mkdir basics
-rmdir   | remove directory         | rmdir basics
-
-You also need to know how to use the following special symbols:
-
-symbol |       meaning     | example
--------|-------------------|---------------
-   .   | current directory | ./a.out
-  ..   | parent directory  | cd ..
-   ~   | home directory    | rm ~/a.out
 
 For this assignment, you should complete the interactive [Codecademy command line tutorial](https://www.codecademy.com/en/courses/learn-the-command-line). You will need to create a free account with Codecademy for this purpose.  The tutorial covers topics that will not appear on quizzes or exams; see the description above and the list of example quiz questions to understand what type of problems you are expected to solve from memory in this course.
 
@@ -87,7 +67,6 @@ For the purposes of this course, please name the executable the same name as the
 ~~~
 c++ filename.cpp -o filename
 ~~~
-
 
 Modify the source code in _hello.cpp_ so that it displays _Hello, Alice._ Test that your changes produce an executable file that runs as expected.
 
