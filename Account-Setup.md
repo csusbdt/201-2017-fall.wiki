@@ -68,7 +68,7 @@ For the purposes of this course, please name the executable the same name as the
 c++ filename.cpp -o filename
 ~~~
 
-Modify the source code in _hello.cpp_ so that it displays _Hello, Alice._ Test that your changes produce an executable file that runs as expected.
+Modify the source code in _hello.cpp_ so that it displays a greeting to you, such as _Hello, David_. Test that your changes produce an executable file that runs as expected.
 
 ## Submit Your Work
 
