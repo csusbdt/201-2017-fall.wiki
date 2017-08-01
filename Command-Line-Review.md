@@ -1,6 +1,10 @@
+## Overview
+
+In this lab you will learn more about working from the command line.
+
 ## Working with Folders/Directories
 
-Create the following directories using the command line.
+Create the following directories using the command line.  Do not create these folders using the tree view of the file system.
 
 ### Local lab machine
 
