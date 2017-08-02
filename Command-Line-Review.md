@@ -51,6 +51,6 @@ Step 2:
 
 Copy the entire _farm1_ folder to a new folder named _farm2_.
 Rearrange the files in farm2 so that the animal files go under the animals folder 
-and the crop files go under the crops folder and delete the files that do not represent
-animals or crops.
+and the crop files go under the crops folder.
+Delete the files that do not represent either animals or crops.
 
