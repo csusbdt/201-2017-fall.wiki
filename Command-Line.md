@@ -67,6 +67,8 @@ command |                  description                 |  example
 --------|----------------------------------------------|---------------------------
 pwd     | print working directory                      | pwd
 ls      | list files and directories                   | ls temp
+ls -l   | produce long list with more details          | ls -l temp
+ls -a   | list all, including hidden files             | ls -a temp
 cd      | change directory                             | cd ../basics
 cp      | copy file or directory                       | cp ex2.cpp ../a3/ex3.cpp
 cp -r   | copy recursively                             | cp -r lab1 lab2
