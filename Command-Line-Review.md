@@ -24,7 +24,7 @@ Create the same folder hierarchy in the [Google Drive](https://www.google.com/dr
 
 Step 1:
 
-Create the following files and folders.  
+Create the following files and folders.
 Use a text editor to put some text in each of the files.
 For example, in horses.txt you can write _I own 5 horses._
 
