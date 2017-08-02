@@ -8,7 +8,7 @@ you will practice writing your first programs to solve simple problems.
 Create the following directories using the command line.
 Do not create these folders using a file system browser.
 
-Step 1: Local computer
+__Step 1:__
 
 On your local machine, under your home directory, create a folder named _Academics._
 
@@ -18,13 +18,13 @@ Under the Fall2017 folder, create subfolders for each of the classes you are tak
 
 Under the CSE201 folder, create subfolders named _Lecture_ and _Lab_.
 
-Step 2: Google drive
+__Step 2:__
 
 Create the same folder hierarchy in the [Google Drive](https://www.google.com/drive/) that comes with your Coyote email ID.
 
-### Exercise 2: Working with folders and files
+## Exercise 2: Working with folders and files
 
-Step 1:
+__Step 1:__
 
 Create the following files and folders.
 Use a text editor to put some text in each of the files.
@@ -48,13 +48,12 @@ For example, in horses.txt you can write _I own 5 horses._
         chicken.txt
 ~~~
 
-Step 2:
+__Step 2:__
 
 Copy the entire _farm1_ folder to a new folder named _farm2_.
 Rearrange the files in farm2 so that the animal files go under the animals folder 
 and the crop files go under the crops folder.
 Delete the files that do not represent either animals or crops.
-
 
 ## Exercise 3: Practice with mathematical expressions (10 points)
 
@@ -69,8 +68,6 @@ The sine function is declared in the cmath header so you'll need to include it a
 ## Exercise 4: The _if_ Statement (10 points)
 
 Write a C++ program that prompts the user to enter a number between 3 and 12, inclusive. If the user enters a number inside [3, 12], the program displays "good number", otherwise the program displays "bad number".
-
-Hint: use an _if_ statement.
 
 ## Exercise 5: Modulo operator (10 points)
 
