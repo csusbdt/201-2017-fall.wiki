@@ -8,7 +8,7 @@ you will practice writing your first programs to solve simple problems.
 Create the following directories using the command line.
 Do not create these folders using a file system browser.
 
-### Step 1: Local computer
+Step 1: Local computer
 
 On your local machine, under your home directory, create a folder named _Academics._
 
@@ -18,7 +18,7 @@ Under the Fall2017 folder, create subfolders for each of the classes you are tak
 
 Under the CSE201 folder, create subfolders named _Lecture_ and _Lab_.
 
-### Step 2: Google drive
+Step 2: Google drive
 
 Create the same folder hierarchy in the [Google Drive](https://www.google.com/drive/) that comes with your Coyote email ID.
 
