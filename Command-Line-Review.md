@@ -81,7 +81,3 @@ Hint: use the modulo operator (%)
 ## Exercise 6: The if-else statement (10 points)
 
 Write a C++ program that prompts the user for a temperature value. The program should print "cool" when the temperature is greater than 40 and less than or equal to 60, should print "warm" when the temperature is greater than 60 and less than or equal to 85 and should print "don't go outside" for all other temperature values.
-
-## Submit Your Work
-
-Submit your work by sending the url of your Cloud9 workspace to the teaching assistant.  The subject line of your email should be _CSE201 Assignment: Conditions_.
