@@ -74,6 +74,7 @@ rm      | remove file or directory                     | rm a.out
 mkdir   | make directory                               | mkdir basics
 rmdir   | remove directory                             | rmdir basics
 echo    | display something                            | echo $PATH
+tree    | display a tree view of a folder              | tree .
 
 You also need to know how to use the following special symbols:
 
