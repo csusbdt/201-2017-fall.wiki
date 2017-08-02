@@ -5,7 +5,8 @@ you will practice writing your first programs to solve simple problems.
 
 ## Exercise 1: Working with Folders/Directories
 
-Create the following directories using the command line.  Do not create these folders using the tree view of the file system.
+Create the following directories using the command line.
+Do not create these folders using a file system browser.
 
 ### Step 1: Local computer
 
