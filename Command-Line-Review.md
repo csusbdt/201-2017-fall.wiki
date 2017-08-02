@@ -45,6 +45,6 @@ For example, in horses.txt you can write _I own 5 horses._
 Step 2:
 
 Copy the entire _farm1_ folder to a new folder named _farm2_.
-Rearrange the files in farm2 so that animal files go under the animals folder 
-and the crop files under the crops folder.
+Rearrange the files in farm2 so that the animal files go under the animals folder 
+and the crop files go under the crops folder.
 
