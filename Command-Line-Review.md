@@ -28,6 +28,7 @@ Create the following files and folders.
 Use a text editor to put some text in each of the files.
 For example, in horses.txt you can write _I own 5 horses._
 
+~~~
 ~/farm1/
     animals/
         horses.txt
@@ -41,6 +42,7 @@ For example, in horses.txt you can write _I own 5 horses._
         cat.txt
         cow.txt
         chicken.txt
+~~~
 
 Step 2:
 
