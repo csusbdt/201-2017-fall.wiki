@@ -6,7 +6,7 @@ In this lab you will learn more about working from the command line.
 
 Create the following directories using the command line.  Do not create these folders using the tree view of the file system.
 
-### Local lab machine
+### Exercise 1: Directories on local machine
 
 On your local machine, under your home directory, create a folder named _academics._
 
@@ -16,6 +16,33 @@ Under the Fall2017 folder, create subfolders for each of the classes you are tak
 
 Under the CSE201 folder, create subfolders named _lecture_ and _lab_.
 
-### Google Drive
+### Exercise 2: Google Drive
 
 Create the same folder hierarchy in the [Google Drive](https://www.google.com/drive/) that comes with your Coyote email ID.
+
+### Exercise 3: Managing folders and files
+
+Step 1:
+
+Create the following files and folders.  
+Use a text editor to put some text in each of the files.
+For example, in horses.txt you can write _I own 5 horses._
+
+~/farm1/
+    animals/
+        horses.txt
+        wheat.txt
+        peanuts.txt
+        apples.txt
+        rice.txt
+    crops/
+        oats.txt
+        dog.txt
+        cat.txt
+        cow.txt
+        chicken.txt
+
+Step 2:
+
+Copy the entire _farm1_ folder to a new folder named _farm2_.
+
