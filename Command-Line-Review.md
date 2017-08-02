@@ -1,6 +1,7 @@
 ## Overview
 
 In this lab you will learn more about working from the command line.
+The exercises should be done using only the command line; do not use a file system browser such as Finder under OS X and Windows Explorer under Windows.
 
 ## Working with Folders/Directories
 
