@@ -69,6 +69,7 @@ pwd     | print working directory                      | pwd
 ls      | list files and directories                   | ls temp
 cd      | change directory                             | cd ../basics
 cp      | copy file or directory                       | cp ex2.cpp ../a3/ex3.cpp
+cp -r   | copy recursively                             | cp -r lab1 lab2
 mv      | move file or directory (also used to rename) | mv hello.cpp bye.cpp
 rm      | remove file or directory                     | rm a.out
 mkdir   | make directory                               | mkdir basics
