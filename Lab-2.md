@@ -74,12 +74,13 @@ If the user enters a number greater than 85, then the program should print "hot"
 
 ## Exercise 5: OR operator (10 points)
 
-Write a C++ program that prompts the user for a temperature.  If the user enters a number between 70 and 85, then print "good weather" else print "bad weather".  Use the __or__ operator to solve this problem.
+Write a C++ program that prompts the user for a temperature.  If the user enters a number between 70 and 85, then print "good weather" else print "bad weather".  Use the __or__ operator (||) to solve this problem.
 
 ## Exercise 6: AND operator (10 points)
 
-Provide a solution to exercise 5 using the __and__operator and not the __or__operator.
+Provide a solution to exercise 5 using the __and__ operator (&amp;&amp;) and not the __or__operator.
 
+<hr>
 <hr>
 
 ## Exercise 4: The _if-else_ Statement (10 points)
