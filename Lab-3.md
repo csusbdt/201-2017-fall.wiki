@@ -62,8 +62,6 @@ Write a program that implements Guess-the-Number game. The program should enter 
 
 Write a program that generates a list of 100 random integers in [0, 100), which means between 0 and 99 inclusive.
 
-To solve this problem, use the _randomInteger_ function you developed for the [[A3 Functions]] assignment.  In other words, use a loop to call the randomInteger function 100 times.
-
 Save the program output by redirecting the standard output stream to a file. To do this, run the program as follows.
 
 ~~~
