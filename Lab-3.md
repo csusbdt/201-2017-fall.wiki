@@ -5,7 +5,6 @@ This includes the following language elements.
 
 * modulo operator
 * rand function
-* switch statement
 * while loop
 * for loop
 * do while loop
