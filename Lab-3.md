@@ -54,11 +54,15 @@ Write a C++ program that prints every integer between 330 and 550, inclusive.  U
 
 Provide a solution to exercise 3 that uses a _for_ loop.
 
-## Exercise 5: Guess-the-Number Game (10 points)
+## Exercise 5: 'Do While' Loops (10 points)
+
+Provide a solution to exercise 3 that uses a _do-while_ loop.
+
+## Exercise 6: Guess-the-Number Game (10 points)
 
 Write a program that implements Guess-the-Number game. The program should enter a loop that starts by printing "What year did Pakistan achieve independence?" After printing this, it reads the user response. (Use cin >> n to read the user response.) If the user enters a value less than 1947, the program prints "too early" and continues the loop. If the user enters a number larger than 1947, the program prints "too late" and continues the loop. If the user enters the number 1947, the program prints "you got it" and then terminates. 
 
-## Exercise 6: Random integers (10 points)
+## Exercise 7: Random integers (10 points)
 
 Write a program that generates a list of 100 random integers in [0, 100), which means between 0 and 99 inclusive.
 
@@ -70,7 +74,7 @@ Save the program output by redirecting the standard output stream to a file. To 
 
 Open numbers.txt in a text editor to see the result.
 
-## Exercise 7: Detecting prime numbers (10 points)
+## Exercise 8: Detecting prime numbers (10 points)
 
 Write a console program that asks the user to enter an integer greater than 1. The program determines if the number entered is prime and writes a message to standard output stream stating whether the number is prime or not. For example, if the user enters 42, the program displays "42 is not prime." If the user enters 47, the program displays "47 is prime."
 
@@ -87,11 +91,10 @@ and so on
 */
 ~~~~
 
-## Exercise 8: Factoring numbers (10 points)
+## Exercise 9: Factoring numbers (10 points)
 
 Write a console program that asks the user to enter a positive integer greater than 1. The program computes the prime factors of the number and prints them. For example, if the user enters 100, the program displays 2 2 5 5.
 
 Develop 8 test cases and verify that your program runs correctly for them. The test cases should contain some prime numbers as well as non-prime numbers. Include tests for edge cases, such as the numbers 2 (the first prime) and 4 (the first non-prime).
 
 Include a description of your test cases in a multi-line comment near the top of your source code. Make sure the comment is nicely organized and easy to read and understand.
-
