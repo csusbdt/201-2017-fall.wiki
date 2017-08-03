@@ -1,7 +1,7 @@
 ## Learning Objectives of this Assignment
 
 * Continue to practice using fundamental aspects of the C++ language.
-* ??
+* Learn the modulo operator.
 
 
 ## Exercise 2: Modulo operator (10 points)
