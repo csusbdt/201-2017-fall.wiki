@@ -67,10 +67,10 @@ The sine function is declared in the cmath header so you'll need to include it a
 #include <cmath>
 ~~~
 
-## Exercise 4: The _if-else_ Statement (10 points)
+## Exercise 4: The _if_ Statement (10 points)
 
 Write a C++ program that prompts the user to enter a temperature.
-If the user enters a number greater than 85, then the program should print "hot" else it should print "cold".
+If the user enters a number greater than 85, then the program should print "Turn the AC on."
 
 ## Exercise 5: OR operator (10 points)
 
