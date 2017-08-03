@@ -11,7 +11,7 @@ Website:          https://github.com/csusbdt/201-2017-fall/wiki
 Instructor:       Dr. David Turner
 Assistant:        Sheeraz Korai
 Email:            "David Turner" <dturner@csusb.edu>
-                  "Sheeraz Korai" <???@???>
+                  "Sheeraz Korai" <sheerazwalid@gmail.com>
 Office hours:     David Turner: Mondays 1:00 - 4:00, Thursdays 3:00 - 4:00
 ~~~
 
