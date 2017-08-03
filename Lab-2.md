@@ -90,4 +90,4 @@ Write a C++ program that prompts the user for a temperature value. The program s
 
 ## Exercise 9: The switch statement (10 points)
 
-Provide a solution to exercise 8 using a switch statement.
+COME UP WITH AN EXERCISE
