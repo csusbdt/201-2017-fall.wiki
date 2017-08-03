@@ -78,7 +78,7 @@ Write a C++ program that prompts the user for a temperature.  If the user enters
 
 ## Exercise 6: AND operator (10 points)
 
-Provide a solution to exercise 5 using the __and__ operator (&amp;&amp;) and not the __or__operator.
+Provide a solution to exercise 5 using the __and__ operator (&amp;&amp;) and not the __or__ operator.
 
 <hr>
 <hr>
