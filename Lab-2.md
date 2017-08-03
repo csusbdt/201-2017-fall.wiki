@@ -1,7 +1,7 @@
-## Overview
+## Learning Objectives of this Assignment
 
-In this lab you will practice working from the command line and
-you will practice writing your first programs to solve simple problems.
+* Continue learning how to work from the Linux command line.
+* Learn how to write programs to solve simple problems.
 
 ## Exercise 1: Working with Folders/Directories
 
