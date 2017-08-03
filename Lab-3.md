@@ -3,6 +3,14 @@
 * Continue to practice using fundamental aspects of the C++ language.
 * ??
 
+
+## Exercise 2: Modulo operator (10 points)
+
+Write a C++ program that prompts the user for an integer. The program reads the integer and displays "even number" if the number is even or "odd number" if the number is odd.
+
+Hint: use the modulo operator (%)
+
+
 ## Exercise 3: Random integers (10 points)
 
 Write a program that prints a random integer.
