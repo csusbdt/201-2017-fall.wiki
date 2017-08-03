@@ -1,17 +1,22 @@
-## Learning Objectives of this Assignment
+## Overview
 
-* Continue to practice using fundamental aspects of the C++ language.
-* Learn the modulo operator.
+The purpose of this lab is to continue to practice using fundamental aspects of the C++ language.
+This includes the following language elements.
 
+* modulo operator
+* rand function
+* switch statement
+* while loop
+* for loop
+* do while loop
 
-## Exercise 2: Modulo operator (10 points)
+## Exercise 1: Modulo operator (10 points)
 
 Write a C++ program that prompts the user for an integer. The program reads the integer and displays "even number" if the number is even or "odd number" if the number is odd.
 
 Hint: use the modulo operator (%)
 
-
-## Exercise 3: Random integers (10 points)
+## Exercise 2: Random integers (10 points)
 
 Write a program that prints a random integer.
 
