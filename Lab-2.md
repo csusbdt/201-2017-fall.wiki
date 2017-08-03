@@ -71,12 +71,6 @@ The sine function is declared in the cmath header so you'll need to include it a
 
 Write a C++ program that prompts the user for a temperature.  If the user enters a number less than 50 or greater than 90 then print "Let's not go out today."
 
-## Exercise 2: Modulo operator (10 points)
-
-Write a C++ program that prompts the user for an integer. The program reads the integer and displays "even number" if the number is even or "odd number" if the number is odd.
-
-Hint: use the modulo operator (%)
-
 
 
 ## Exercise 4: The _if-else_ Statement (10 points)
