@@ -54,14 +54,11 @@ Write a C++ program that prints every integer between 330 and 550, inclusive.  U
 
 Provide a solution to exercise 3 that uses a _for_ loop.
 
----
-
-
 ## Exercise 5: Guess-the-Number Game (10 points)
 
-Write a program that implements Guess-the-Number game. The program should enter a loop that starts by printing "What is the number?" After printing this, it reads the user response. (Use cin >> n to read the user response.) If the user enters a value less than 1776, the program prints "too small" and continues the loop. If the user enters a number larger than 1776, the program prints "too big" and continues the loop. If the user enters the number 1776, the program prints "you got it" and then terminates. 
+Write a program that implements Guess-the-Number game. The program should enter a loop that starts by printing "What year did Pakistan achieve independence?" After printing this, it reads the user response. (Use cin >> n to read the user response.) If the user enters a value less than 1947, the program prints "too early" and continues the loop. If the user enters a number larger than 1947, the program prints "too late" and continues the loop. If the user enters the number 1947, the program prints "you got it" and then terminates. 
 
-## Exercise 3: Random integers (10 points)
+## Exercise 6: Random integers (10 points)
 
 Write a program that generates a list of 100 random integers in [0, 100), which means between 0 and 99 inclusive.
 
