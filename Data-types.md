@@ -8,12 +8,12 @@ All programmer-chosen identifiers, which includes variable names, are case sensi
 
 ## Types
 
-An item of data used in a program has a _type_.   The fundamental data types that we will use in this course are as follows.
+An item of data used in a program has a _type_. The fundamental data types that we will use in this course are as follows.
 
  type  | typical size in bytes
 -------|----------------------
-char   | 1 byte
 int    | 4 bytes
+char   | 1 byte
 double | 8 bytes
 bool   | 4 bytes (because it's an int)
 
