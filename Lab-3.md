@@ -1,6 +1,7 @@
-## Overview
+## Learning Objectives of this Assignment
 
-In this lab you will continue to practice using fundamental aspects of the C++ language.
+* Continue to practice using fundamental aspects of the C++ language.
+* ??
 
 ## Exercise 1: OR operator (10 points)
 
