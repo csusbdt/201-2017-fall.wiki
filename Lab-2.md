@@ -87,3 +87,7 @@ Write a C++ program that prompts the user to enter a number between 3 and 12, in
 ## Exercise 8: The else-if statement (10 points)
 
 Write a C++ program that prompts the user for a temperature value. The program should print "cool" when the temperature is greater than 40 and less than or equal to 60, should print "warm" when the temperature is greater than 60 and less than or equal to 85 and should print "don't go outside" for all other temperature values.
+
+## Exercise 9: The switch statement (10 points)
+
+Provide a solution to exercise 8 using a switch statement.
