@@ -84,6 +84,6 @@ Provide a solution to exercise 5 using the __and__ operator (&amp;&amp;).
 
 Write a C++ program that prompts the user to enter a number between 3 and 12, inclusive. If the user enters a number inside [3, 12], the program displays "good number", otherwise the program displays "bad number".
 
-## Exercise 8: More of the if-else statement (10 points)
+## Exercise 8: The else-if statement (10 points)
 
 Write a C++ program that prompts the user for a temperature value. The program should print "cool" when the temperature is greater than 40 and less than or equal to 60, should print "warm" when the temperature is greater than 60 and less than or equal to 85 and should print "don't go outside" for all other temperature values.
