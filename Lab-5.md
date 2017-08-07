@@ -12,7 +12,8 @@ int minValue(int a[], int len) {
 }
 ~~~
 
-Hint: the function fails for some arrays; try to come up with an array that causes the function to fail.
+Hint: the function fails for some arrays; try to come up with an array that causes the function to fail
+(returns a value that is not the minimum).
 
 
 ## Exercise 2: Two dimensional arrays
