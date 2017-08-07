@@ -14,18 +14,25 @@ int minValue(int a[], int len) {
 
 Hint: the function fails for some arrays; try to come up with an array that causes the function to fail.
 
-2) Implement a function that counts the number of negative integers in a two-dimensional array with 100 rows and 100 columns. The function takes a two-dimensional array of int and returns the number of negative numbers in it. A declaration of the function is shown below.
+
+## Exercise 2: Two dimensional arrays
+
+Implement a function that counts the number of negative integers in a two-dimensional array with 100 rows and 100 columns. The function takes a two-dimensional array of int and returns the number of negative numbers in it. A declaration of the function is shown below.
 
 ~~~
 int countNegatives(int a[100][100]);
 ~~~
 
-4) Provide an implementation of the _maximum_ function whose declaration is shown below. The first argument of the function is an array of int and the second argument is the number of ints that are in the array. The function returns the largest int that is in the array.
+## Exercise 4: Max value in an array
+
+ Provide an implementation of the _maximum_ function whose declaration is shown below. The first argument of the function is an array of int and the second argument is the number of ints that are in the array. The function returns the largest int that is in the array.
 ~~~
 int maximum(int a[], int numberOfElements)
 ~~~
 
-5) Implement the function _countOccurrences_ whose declaration appears below. The first argument of the function is an array _a_ of integers, the second argument _len_ is the number of elements in the array, and the third argument is an integer _k_. The function returns the number of times _k_ occurs in _a_.
+## Exercise 5:
+
+Implement the function _countOccurrences_ whose declaration appears below. The first argument of the function is an array _a_ of integers, the second argument _len_ is the number of elements in the array, and the third argument is an integer _k_. The function returns the number of times _k_ occurs in _a_.
 ~~~
 int countOccurrences(int a[], int len, int k)
 ~~~
