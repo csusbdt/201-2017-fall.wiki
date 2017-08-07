@@ -1,4 +1,27 @@
-## Exercise 1: IsEven function (10 points)
+## Exercise 1: Debugging compilation error
+
+The following code does not compile.  Fix it.
+
+~~~
+#include &lt;iostream>
+#include &lt;cstdlib>
+
+using namespace std;
+
+int main(int argc, char * args[]) {
+        srand(time(0));
+        int n = randomBetween(10, 20);
+        cout << "Random number between 10 and 20: " << n << endl;
+}
+
+int randomBetween(int s, int e) {
+        int range = e - s;
+        int n = s + rand() % range;
+        return n;
+}
+~~~
+
+## Exercise 2: IsEven function (10 points)
 
 Write a function named _isEven_ that takes an integer argument _n_ and returns a boolean value.  Implement the function so that it returns _true_ when _n_ is even and _false_ when _n_ is odd.
 
