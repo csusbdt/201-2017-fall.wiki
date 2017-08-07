@@ -65,21 +65,6 @@ Implement a function that returns an integer that is one greater than the intege
 int addOne(int k);
 ~~~
 
-Write test code with assertions to verify that your function is correctly implemented.
-
-For example, the following tests that the function works correctly for several different values.
-
-~~~
-assert(addOne(-3) == -2);
-assert(addOne( 0) == 1);
-assert(addOne( 1) == 2);
-~~~
-
-You need to include the cassert header in your code in order to use the assert function.
-
-~~~
-#include <cassert>
-~~~
 
 ## Exercise 7: Pass by reference (10 points)
 
