@@ -23,8 +23,23 @@ Provide an implementation of the _maximum_ function whose declaration is shown b
 int maximum(int a[], int numberOfElements)
 ~~~
 
+## Exercise 3: Counting occurrences
 
-## Exercise 2: Two dimensional arrays
+Implement the function _countOccurrences_ whose declaration appears below. The first argument of the function is an array _a_ of integers, the second argument _len_ is the number of elements in the array, and the third argument is an integer _k_. The function returns the number of times _k_ occurs in _a_.
+
+~~~
+int countOccurrences(int a[], int len, int k)
+~~~
+
+## Exercise 3:
+
+Implement a function that determines if an array of int is lucky. The function returns true if the array passed into it contains at least one 7 and no 13's; otherwise it returns false. A declaration of the function is shown below.
+~~~
+bool isLucky(int a[], int len)
+~~~
+
+
+## Exercise 4: Two dimensional arrays
 
 Implement a function that counts the number of negative integers in a two-dimensional array with 100 rows and 100 columns. The function takes a two-dimensional array of int and returns the number of negative numbers in it. A declaration of the function is shown below.
 
@@ -33,19 +48,21 @@ int countNegatives(int a[100][100]);
 ~~~
 
 
-## Exercise 4:
-
-Implement the function _countOccurrences_ whose declaration appears below. The first argument of the function is an array _a_ of integers, the second argument _len_ is the number of elements in the array, and the third argument is an integer _k_. The function returns the number of times _k_ occurs in _a_.
-~~~
-int countOccurrences(int a[], int len, int k)
-~~~
-
 ## Exercise 4: Two dimensional arrays
 
 Implement the function _isAllZeros_ that uses a loop nested inside another loop to determine whether a 2-dimensional array contains only zeros. A declaration of the function is shown above. The array passed into the function will have 50 rows and 100 columns.
 ~~~
 bool isAllZeros(int a[50][100])
 ~~~
+
+
+
+8) Write a function called _isStrictlyIncreasing_ that checks whether an array of integers contains values that are in strictly increasing order. A declaration of the function is shown below. The function returns true if the elements are in strictly increasing order; otherwise it returns false. For example, it will return true for (-2, 4, 5, 6, 8) and it will return false for (3, 4, 6, 6, 9).
+~~~
+bool isStrictlyIncreasing(int a[], int len)
+~~~
+
+
 
 ## Exercise 6: 
 
@@ -54,15 +71,7 @@ Write a function that checks whether two arrays are identical (contain exactly t
 bool areIdentical(int a[], int b[], int len)
 ~~~
 
-8) Write a function called _isStrictlyIncreasing_ that checks whether an array of integers contains values that are in strictly increasing order. A declaration of the function is shown below. The function returns true if the elements are in strictly increasing order; otherwise it returns false. For example, it will return true for (-2, 4, 5, 6, 8) and it will return false for (3, 4, 6, 6, 9).
-~~~
-bool isStrictlyIncreasing(int a[], int len)
-~~~
 
-9) Implement a function that determines if an array of int is lucky. The function returns true if the array passed into it contains at least one 7 and no 13's; otherwise it returns false. A declaration of the function is shown below.
-~~~
-bool isLucky(int a[], int len)
-~~~
 
 10) Implement a function that determines if an array of int is lucky. The function returns true if the array passed into it contains more 7's than 13's; otherwise it returns false. A declaration of the function is shown below.
 ~~~
