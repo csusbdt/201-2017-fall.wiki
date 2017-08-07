@@ -5,7 +5,7 @@ The function minValue given below is supposed to return the smallest value that 
 ~~~
 int minValue(int a[], int len) {
     int smallest = 0;
-    for (int i = 0; i < len, ++i) {
+    for (int i = 0; i < len; ++i) {
         If (a[i] < smallest) smallest = a[i];
     }
     return smallest;
@@ -23,26 +23,30 @@ Implement a function that counts the number of negative integers in a two-dimens
 int countNegatives(int a[100][100]);
 ~~~
 
-## Exercise 4: Max value in an array
+## Exercise 3: Max value in an array
 
  Provide an implementation of the _maximum_ function whose declaration is shown below. The first argument of the function is an array of int and the second argument is the number of ints that are in the array. The function returns the largest int that is in the array.
 ~~~
 int maximum(int a[], int numberOfElements)
 ~~~
 
-## Exercise 5:
+## Exercise 4:
 
 Implement the function _countOccurrences_ whose declaration appears below. The first argument of the function is an array _a_ of integers, the second argument _len_ is the number of elements in the array, and the third argument is an integer _k_. The function returns the number of times _k_ occurs in _a_.
 ~~~
 int countOccurrences(int a[], int len, int k)
 ~~~
 
-6) Implement the function _isAllZeros_ that uses a loop nested inside another loop to determine whether a 2-dimensional array contains only zeros. A declaration of the function is shown above. The array passed into the function will have 50 rows and 100 columns.
+## Exercise 4: Two dimensional arrays
+
+Implement the function _isAllZeros_ that uses a loop nested inside another loop to determine whether a 2-dimensional array contains only zeros. A declaration of the function is shown above. The array passed into the function will have 50 rows and 100 columns.
 ~~~
 bool isAllZeros(int a[50][100])
 ~~~
 
-7) Write a function that checks whether two arrays are identical (contain exactly the same elements in the same order). A declaration of the function is shown below. The function returns true if the two arrays are identical; otherwise it returns false.
+## Exercise 6: 
+
+Write a function that checks whether two arrays are identical (contain exactly the same elements in the same order). A declaration of the function is shown below. The function returns true if the two arrays are identical; otherwise it returns false.
 ~~~
 bool areIdentical(int a[], int b[], int len)
 ~~~
