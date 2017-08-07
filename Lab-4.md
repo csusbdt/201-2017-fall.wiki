@@ -17,17 +17,7 @@ and so on
 */
 ~~~~
 
-## Exercise 5: Detecting prime numbers with functions (10 points)
-
-Implement a function that takes an integer value and returns true if the integer is a prime number and false otherwise. The function should have the following signature.
-
-~~~
-bool isPrime(int n)
-~~~
-
-Include the function in a console program that calls the isPrime function with a range of values that test several common cases as well as the boundary cases. Use cout for each test case. 
-
-## Exercise 6: Factoring numbers (10 points)
+## Exercise 2: Factoring numbers (10 points)
 
 Write a console program that asks the user to enter a positive integer greater than 1. The program computes the prime factors of the number and prints them. For example, if the user enters 100, the program displays 2 2 5 5.
 
