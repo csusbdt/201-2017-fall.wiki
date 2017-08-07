@@ -1,4 +1,4 @@
-## Exercise 1: Debugging compilation error
+## Exercise 1: Debugging compilation errors
 
 The following code does not compile.  Fix it.
 
