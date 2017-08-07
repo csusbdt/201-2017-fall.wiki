@@ -1,19 +1,6 @@
 __UNDER CONSTRUCTION__
 
-
-## Exercise 1: Detecting prime numbers with functions (10 points)
-
-Implement a function that takes an integer value and returns true if the integer is a prime number and false otherwise. The function should have the following signature.
-
-~~~
-bool isPrime(int n)
-~~~
-
-Include the function in a console program that calls the isPrime function with a range of values that test several common cases as well as the boundary cases. Use cout for each test case. 
-
-
-
-## Exercise 4: Detecting prime numbers (10 points)
+## Exercise 1: Detecting prime numbers (10 points)
 
 Write a console program that asks the user to enter an integer greater than 1. The program determines if the number entered is prime and writes a message to standard output stream stating whether the number is prime or not. For example, if the user enters 42, the program displays "42 is not prime." If the user enters 47, the program displays "47 is prime."
 
