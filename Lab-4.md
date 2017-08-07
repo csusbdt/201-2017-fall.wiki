@@ -25,64 +25,8 @@ Develop 8 test cases and verify that your program runs correctly for them. The t
 
 Include a description of your test cases in a multi-line comment near the top of your source code. Make sure the comment is nicely organized and easy to read and understand.
 
-## Submit Your Work
-
-Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC the instructor.  The subject line of your email should be _CSE201 Assignment: Loops_.
 
 <!--
-## Example quiz questions
-
-1) Any problem from the above exercises.
-
-2) When the following code runs, what does it print?
-
-~~~
-int i = 3;
-while (i < 27) {
-    cout << i + 1;
-    i = i * 3;
-}
-~~~
-
-3) When the following code runs, what does it print?
-
-~~~
-int n = 10;
-for (int i = 0; i < 40; ++i) {
-    n = n + 3;
-}
-cout << n + 2;
-~~~
-
-4) When the following code runs, what does it print?
-
-~~~
-int i = 5;
-while (i > 0) {
-    i = i - 2;
-}
-cout << i;
-~~~
-
-5) When the following code runs, what does it print?
-
-~~~
-int i = 4;
-for (int k = 0; k < 300; ++k) {
-    i = i + 3;
-}
-cout << i;
-~~~
-
-6) When the following code runs, what does it print?
-
-~~~
-int i = 66;
-while (i > 3) {
-    i = i / 2;
-}
-cout << i;
-~~~
 
 7) Write code that prints 220 random integers that are greater than or equal to 0 and strictly less than 200.
 
