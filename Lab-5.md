@@ -12,6 +12,7 @@ int minValue(int a[], int len) {
 }
 ~~~
 
+Hint: the function fails for some arrays; try to come up with an array that causes the function to fail.
 
 2) Implement a function that counts the number of negative integers in a two-dimensional array with 100 rows and 100 columns. The function takes a two-dimensional array of int and returns the number of negative numbers in it. A declaration of the function is shown below.
 
