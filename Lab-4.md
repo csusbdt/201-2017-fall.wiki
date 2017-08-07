@@ -3,8 +3,8 @@
 The following code does not compile.  Fix it.
 
 ~~~
-#include &lt;iostream>
-#include &lt;cstdlib>
+#include <iostream>
+#include <cstdlib>
 
 using namespace std;
 
