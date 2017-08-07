@@ -49,7 +49,9 @@ Implement a function named _randomInteger_ that takes as arguments a lower bound
 Write a program that prompts the user for a lower bound and an upper bound.  After the user inputs these values, the program should call your _randomInteger_ function to get a random integer between the lower and upper bounds.  The program displays this value to the user and then terminates.
 
 
-## Exercise 5: Implement a function that determines if an integer is lucky. The function returns true if the number passed into it is divisible by 7 and not by 13; otherwise it returns false. A declaration of the function is shown below.
+## Exercise 5: Lucky function
+
+Implement a function that determines if an integer is lucky. The function returns true if the number passed into it is divisible by 7 and not by 13; otherwise it returns false. A declaration of the function is shown below.
 
 ~~~
 bool isLucky(int n)
