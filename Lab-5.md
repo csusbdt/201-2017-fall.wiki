@@ -1,6 +1,6 @@
-Exercise 1: Debugging
+## Exercise 1: Debugging logic errors
 
-The function minValue given below is supposed to return the smallest value that appears in an array; however, there is a logic error in the code. Write test code that exposes the error.  Your test code should use the assert function to terminate the program.
+The function minValue given below is supposed to return the smallest value that appears in an array; however, there is a logic error in the code. Fix it.
 
 ~~~
 int minValue(int a[], int len) {
