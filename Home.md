@@ -2,8 +2,8 @@
 |:-------:|-------------|------------------------------------------------------|--------------------------------|
 |     1   | Sep 22      | [[Syllabus]]<br>[[Introduction]]<br>[[Command Line]] | [[Lab 1]]                      |
 |     2   | Sep 29      | [[Variables]]<br>[[Data types]]<br>[[Input/Output]]  | [[Lab 2]]                      |
-|     3   | Oct 6       | [[Conditions]]                                       | [[Lab 3]]<br> Quiz(Command Line) |
-|     4   | Oct 13      | [[Loops]]                                            | [[Lab 4]]<br>[[Code Styling]]<br>[[Scope]]  |
+|     3   | Oct 6       | [[Conditions]]<br>[[Loops]]                          | [[Lab 3]]<br> Quiz(Command Line) |
+|     4   | Oct 13      | [[?]]                                            | [[Lab 4]]<br>[[Code Styling]]<br>[[Scope]]  |
 |     5   | Oct 20      | [[Functions]]                                        |                                |
 |     6   | Oct 27      | [[Arrays]]                                           | MIDTERM (25%)                  |
 |     7   | Nov 3       | [[Searching]]<br>[[Sorting]]                         |                                |
