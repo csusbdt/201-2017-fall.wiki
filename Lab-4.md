@@ -50,6 +50,7 @@ Write a program that prompts the user for a lower bound and an upper bound.  Aft
 
 
 ## Exercise 5: Implement a function that determines if an integer is lucky. The function returns true if the number passed into it is divisible by 7 and not by 13; otherwise it returns false. A declaration of the function is shown below.
+
 ~~~
 bool isLucky(int n)
 ~~~
