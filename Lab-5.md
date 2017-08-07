@@ -6,7 +6,7 @@ The function minValue given below is supposed to return the smallest value that 
 int minValue(int a[], int len) {
     int smallest = 0;
     for (int i = 0; i < len; ++i) {
-        If (a[i] < smallest) smallest = a[i];
+        if (a[i] < smallest) smallest = a[i];
     }
     return smallest;
 }
