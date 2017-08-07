@@ -1,11 +1,7 @@
 __UNDER CONSTRUCTION__
 
-## Assignment Folder
 
-The source code files for this assignment should be placed in a folder named _loops_ in your Cloud9 workspace.  The files should be named as _ex1.cpp_ for exercise 1, _ex2.cpp_ for exercise 2, and so on.
-
-
-## Exercise 5: Detecting prime numbers with functions (10 points)
+## Exercise 1: Detecting prime numbers with functions (10 points)
 
 Implement a function that takes an integer value and returns true if the integer is a prime number and false otherwise. The function should have the following signature.
 
