@@ -26,8 +26,7 @@ int randomBetween(int s, int e) {
 
 Write a function named _isEven_ that takes an integer argument _n_ and returns a boolean value.  Implement the function so that it returns _true_ when _n_ is even and _false_ when _n_ is odd.
 
-Write test code with assertions to verify that you implemented the function correctly.
-
+Write a program that calls the isEven function to test it.
 
 ## Exercise 3: Strings (10 points)
 
