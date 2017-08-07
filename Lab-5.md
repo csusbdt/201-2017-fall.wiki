@@ -23,6 +23,7 @@ Provide an implementation of the _maximum_ function whose declaration is shown b
 int maximum(int a[], int numberOfElements)
 ~~~
 
+
 ## Exercise 3: Counting occurrences
 
 Implement the function _countOccurrences_ whose declaration appears below. The first argument of the function is an array _a_ of integers, the second argument _len_ is the number of elements in the array, and the third argument is an integer _k_. The function returns the number of times _k_ occurs in _a_.
@@ -30,6 +31,7 @@ Implement the function _countOccurrences_ whose declaration appears below. The f
 ~~~
 int countOccurrences(int a[], int len, int k)
 ~~~
+
 
 ## Exercise 4: Lucky arrays
 
@@ -79,9 +81,7 @@ int total(int a[100][100])
 ~~~
 
 
-
-
-## Exercise 3: Two-dimensional arrays (10 points)
+## Exercise 10: Two-dimensional arrays (10 points)
 
 ~~~
 bool isAllZeros(int a[50][100]);
@@ -90,22 +90,10 @@ bool isAllZeros(int a[50][100]);
 Implement the function isAllZeros that uses a loop nested inside another loop to determine whether a 2-dimensional array contains only zeros. A declaration of the function is shown above. The array passed into the function will have 50 rows and 100 columns.
 
 
-
-
-## Exercise 5: Unlucky Arrays (10 points)
+## Exercise 11: Unlucky Arrays (10 points)
 
 ~~~
 bool isUnlucky(int a[], int len);
 ~~~
 
 Implement a function that determines if the unlucky number 13 appears in an array. The function returns true if 13 appears in the array at least once; otherwise it returns false. Test your code with multiple cases. 
-
-## Exercise 6: Ordered Arrays (10 points)
-
-~~~
-bool isStrictlyIncreasing(int a[], int len);
-~~~
-
-Write a predicate function called isStrictlyIncreasing that checks whether an array of integers contains values that are in strictly increasing order. A declaration of the function is shown above. The function returns true if the elements are in strictly increasing order; otherwise it returns false. For example, it will return true for (-2, 4, 5, 6, 8) and it will return false for (3, 4, 6, 6, 9).
-
-Hint: Compare a[i] with a[i + 1] and remember to stop at i = n - 1 so you don't access a value past the end of the array.
