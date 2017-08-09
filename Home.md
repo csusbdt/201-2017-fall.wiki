@@ -5,8 +5,8 @@
 |     3   | Oct 6       | [[Conditions]]<br>[[Loops]]                          | [[Lab 3]]<br> Quiz(Command Line) |
 |     4   | Oct 13      | [[Functions]]<br>[[Code Styling]]<br>[[Scope]]       | [[Lab 4]]                      |
 |     5   | Oct 20      | [[Arrays]]                                           | [[Lab 5]]                      |
-|     6   | Oct 27      | MIDTERM (25%)                                        | [[Lab 6]]                      |
-|     7   | Nov 3       | [[Searching]]<br>[[Sorting]]                         |                                |
+|     6   | Oct 27      | [[Searching]]<br>[[Sorting]]                         | [[Lab 6]]                      |
+|     7   | Nov 3       | MIDTERM (25%)                                        | [[Lab 7]]                      |
 |         | Nov 10      | HOLIDAY                                              |                                |
 |     8   | Nov 17      | [[Vectors]]                                          | HOMEWORK DEADLINE by Midnight (15%)  |
 |         | Nov 24      | HOLIDAY                                              |                                |
