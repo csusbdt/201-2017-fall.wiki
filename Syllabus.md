@@ -3,12 +3,15 @@ Course:           CSE 201 Introduction to Computer Science I
 School:           CSUSB
 Quarter:          Fall 2017
 Prerequisites:    Some exposure to programming
-Lecture:          Monday 6:00 - 7:15, HP 125
-Lab:              Monday 7:30 - 9:20, JB 359
-Textbook:         No required text (Big C++ or other text is recommended)
-Website:          https://github.com/csusbdt/202-2017-fall/wiki
+Lecture Sec 12:   Friday 12:00 - 1:50, JB 140
+Lab Sec 13:       Friday 2:00 - 3:50, JB 358
+Lab Sec 14:       Friday 2:00 - 3:50, JB 359
+Textbook:         Big C++ by Cay Horstmann, any edition
+Website:          https://github.com/csusbdt/201-2017-fall/wiki
 Instructor:       Dr. David Turner
+Assistant:        Sheeraz Korai
 Email:            "David Turner" <dturner@csusb.edu>
+                  "Sheeraz Korai" <sheerazwalid@gmail.com>
 Office hours:     David Turner: Mondays 1:00 - 4:00, Thursdays 3:00 - 4:00
 ~~~
 
