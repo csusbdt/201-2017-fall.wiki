@@ -40,7 +40,6 @@ Implement a function that determines if an array of int is lucky. The function r
 bool isLucky(int a[], int len)
 ~~~
 
-
 ## Exercise 5: Two dimensional arrays
 
 Implement a function that counts the number of negative integers in a two-dimensional array with 100 rows and 100 columns. The function takes a two-dimensional array of int and returns the number of negative numbers in it. A declaration of the function is shown below.
@@ -49,51 +48,24 @@ Implement a function that counts the number of negative integers in a two-dimens
 int countNegatives(int a[100][100]);
 ~~~
 
-
-## Exercise 6: Two dimensional arrays
-
-Implement the function _isAllZeros_ that uses a loop nested inside another loop to determine whether a 2-dimensional array contains only zeros. A declaration of the function is shown above. The array passed into the function will have 50 rows and 100 columns.
-~~~
-bool isAllZeros(int a[50][100])
-~~~
-
-
-## Exercise 7: Strictly increasing arrays
+## Exercise 6: Strictly increasing arrays
 
 Write a function called _isStrictlyIncreasing_ that checks whether an array of integers contains values that are in strictly increasing order. A declaration of the function is shown below. The function returns true if the elements are in strictly increasing order; otherwise it returns false. For example, it will return true for (-2, 4, 5, 6, 8) and it will return false for (3, 4, 6, 6, 9).
 ~~~
 bool isStrictlyIncreasing(int a[], int len)
 ~~~
 
-## Exercise 8: Comparing arrays
+## Exercise 7: Comparing arrays
 
 Write a function that checks whether two arrays are identical (contain exactly the same elements in the same order). A declaration of the function is shown below. The function returns true if the two arrays are identical; otherwise it returns false.
 ~~~
 bool areIdentical(int a[], int b[], int len)
 ~~~
 
-## Exercise 9: Summing across 2D arrays
+## Exercise 8: Summing across 2D arrays
 
-11) Implement a function that computes the total sum of all values in a 2-dimensional array with 100 rows and 100 columns. The function takes a two-dimensional array of int and returns the total sum of all its values. A declaration of the function is shown below.
+Implement a function that computes the total sum of all values in a 2-dimensional array with 100 rows and 100 columns. The function takes a two-dimensional array of int and returns the total sum of all its values. A declaration of the function is shown below.
 
 ~~~
 int total(int a[100][100])
 ~~~
-
-
-## Exercise 10: Two-dimensional arrays (10 points)
-
-~~~
-bool isAllZeros(int a[50][100]);
-~~~
-
-Implement the function isAllZeros that uses a loop nested inside another loop to determine whether a 2-dimensional array contains only zeros. A declaration of the function is shown above. The array passed into the function will have 50 rows and 100 columns.
-
-
-## Exercise 11: Unlucky Arrays (10 points)
-
-~~~
-bool isUnlucky(int a[], int len);
-~~~
-
-Implement a function that determines if the unlucky number 13 appears in an array. The function returns true if 13 appears in the array at least once; otherwise it returns false. Test your code with multiple cases. 
