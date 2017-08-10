@@ -8,8 +8,8 @@
 |     6   | Oct 27      | [[Searching]]<br>[[Sorting]]                         | [[Lab 6]]                      |
 |     7   | Nov 3       | MIDTERM (25%)                                        | [[Lab 7]]                      |
 |         | Nov 10      | HOLIDAY                                              |                                |
-|     8   | Nov 17      | [[Vectors]]                                          | HOMEWORK DEADLINE by Midnight (15%)  |
+|     8   | Nov 17      | [[Vectors]]                                          | [[Lab 8]]                      |
 |         | Nov 24      | HOLIDAY                                              |                                |
-|     9   | Dec 1       | [[Classes]]                                          |                                |
-|    10   | Dec 4 (Mon) | [[Review]]                                           |                                |
+|     9   | Dec 1       | [[Classes]]                                          | [[Lab 9]]                      |
+|    10   | Dec 4 (Mon) | [[Review]]                                           | [[Lab 10]]                     |
 |    11   | Dec 8       | FINAL EXAMINATION (40%)                              |                                |
