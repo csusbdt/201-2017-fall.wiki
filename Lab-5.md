@@ -55,17 +55,3 @@ Write a function called _isStrictlyIncreasing_ that checks whether an array of i
 bool isStrictlyIncreasing(int a[], int len)
 ~~~
 
-## Exercise 7: Comparing arrays
-
-Write a function that checks whether two arrays are identical (contain exactly the same elements in the same order). A declaration of the function is shown below. The function returns true if the two arrays are identical; otherwise it returns false.
-~~~
-bool areIdentical(int a[], int b[], int len)
-~~~
-
-## Exercise 8: Summing across 2D arrays
-
-Implement a function that computes the total sum of all values in a 2-dimensional array with 100 rows and 100 columns. The function takes a two-dimensional array of int and returns the total sum of all its values. A declaration of the function is shown below.
-
-~~~
-int total(int a[100][100])
-~~~
