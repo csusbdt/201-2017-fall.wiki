@@ -1,3 +1,12 @@
+## TODO List
+
+* Starting from Lab 3, start each lab with a debugging exercise the previous lab.
+* Add a pointer problem.
+* Write a brief lecture on fstream and struct (to be covered before classes)
+* book
+* 
+
+
 | Meeting |    Date     |                Reading/Lecture                       |      Lab Activities/ Quizes    | 
 |:-------:|-------------|------------------------------------------------------|--------------------------------|
 |     1   | Sep 22      | [[Syllabus]]<br>[[Introduction]]<br>[[Command Line]] | [[Lab 1]]                      |
