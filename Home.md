@@ -4,7 +4,7 @@
 * Add a pointer problem.
 * Write a brief lecture on fstream and struct (to be covered before classes)
 * book
-* 
+* command line scripts
 
 
 | Meeting |    Date     |                Reading/Lecture                       |      Lab Activities/ Quizes    | 
