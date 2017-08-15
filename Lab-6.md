@@ -26,14 +26,14 @@ int main(int argc, char * args[]) {
 ~~~
 
 
-## Exercise 1: Comparing arrays
+## Exercise 2: Comparing arrays
 
 Write a function that checks whether two arrays are identical (contain exactly the same elements in the same order). A declaration of the function is shown below. The function returns true if the two arrays are identical; otherwise it returns false.
 ~~~
 bool areIdentical(int a[], int b[], int len)
 ~~~
 
-## Exercise 2: Summing across 2D arrays
+## Exercise 3: Summing across 2D arrays
 
 Implement a function that computes the total sum of all values in a 2-dimensional array with 100 rows and 100 columns. The function takes a two-dimensional array of int and returns the total sum of all its values. A declaration of the function is shown below.
 
@@ -41,7 +41,7 @@ Implement a function that computes the total sum of all values in a 2-dimensiona
 int total(int a[100][100])
 ~~~
 
-## Exercise 3: Linear Search (10 points)
+## Exercise 4: Linear Search (10 points)
 
 ~~~
 int search(int a[], int size, int k);
@@ -49,7 +49,7 @@ int search(int a[], int size, int k);
 
 Implement a function that searches for a given value k in an array of integers. Do not assume the values are in order. If the value is found, the function returns the index of the value in the array; otherwise it returns -1. For example, for v = (-2, 4, 18, 6, -10) and k = 1, the function returns -1. and for k = 4 it returns 1. A declaration of the function is given above. Include test code with assertions.
 
-## Exercise 4: Binary search (10 points)
+## Exercise 5: Binary search (10 points)
 
 ~~~
 int binarySearch(int a[], int size, int k);
@@ -59,7 +59,7 @@ Implement a function that uses binary search to find a given value _k_ in an arr
 
 Write test code that thoroughly tests your function. Express your tests using assertions.
 
-## Exercise 5: Sorting (10 points)
+## Exercise 6: Sorting (10 points)
 
 ~~~
 void mysort(int a[], int len);
@@ -73,7 +73,7 @@ Implement a simple sorting algorithm rather than an efficient algorithm.
 
 Write code that thoroughly tests your function. Express your tests using assertions.
 
-## Exercise 6: Comparison (10 points)
+## Exercise 7: Comparison (10 points)
 
 For this exercise, create 2 programs defined in files _slow.cpp_ and _fast.cpp_.
 
