@@ -1,3 +1,31 @@
+## Exercise 1: Debugging exercise
+
+Define a lucky array as one that contains at least one 7.
+The following function was written to determine whether a given array of int is lucky.
+However, it has a logic error.  Fix the code.
+
+~~~
+bool isLucky(int a[], int len) {
+    for (int i = 0; i < len; ++i) {
+        if (a[i] == 7) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+}
+
+int main(int argc, char * args[]) {
+    int a[] = { 13, 0, -7, 3, 7, 9, 11, 7 }
+    if (isLucky(a, 7)) {
+        cout << "Array a is lucky." << endl;
+    } else {
+        cout << "Array a is unlucky." << endl;
+    }
+}
+~~~
+
+
 ## Exercise 1: Comparing arrays
 
 Write a function that checks whether two arrays are identical (contain exactly the same elements in the same order). A declaration of the function is shown below. The function returns true if the two arrays are identical; otherwise it returns false.
