@@ -1,8 +1,10 @@
+<!--
 ## Learning Objectives of this Assignment
 
 * Learn how to work from the Linux command line.
 * Learn how to use Cloud9.
 * Learn a simple approach to compile and run console programs written in C++.
+-->
 
 ## Background
 
@@ -63,6 +65,7 @@ The above command generates an executable file named _a.out_. To run this file, 
 
 __Modify the source code in _hello.cpp_ so that it displays a greeting to you, such as _Hello, David_.__ Test that your changes produce an executable file that runs as expected.
 
+<!--
 ## Submit Your Work
 
 To complete this lab, send an email to the teaching assistant that includes: your full name, a link to your Codecademy profile, and the URL of your Cloud9 cse201 workspace and CC the instructor in the email.  You can find these email addresses in the course syllabus. The subject line of your email should be __CSE201 Assignment: Command Line__.
@@ -83,6 +86,7 @@ To get the Codecademy profile link do the following.
 To get your Cloud9 cse201 workspace link, do the following.
 
 After logging into Cloud9, open your cse201 workspace by clicking the Green _Open_ button.  Then copy the URL on top of the browser screen. It should look like the following: `https://ide.c9.io/[cloud9_id]/cse201`, where `[cloud9_id]` is represented as the username you chose when you made the account.
+-->
 
 <!--
 ## Example quiz questions
