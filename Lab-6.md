@@ -47,7 +47,7 @@ int total(int a[100][100])
 int search(int a[], int size, int k);
 ~~~
 
-Implement a function that searches for a given value k in an array of integers. Do not assume the values are in order. If the value is found, the function returns the index of the value in the array; otherwise it returns -1. For example, for v = (-2, 4, 18, 6, -10) and k = 1, the function returns -1. and for k = 4 it returns 1. A declaration of the function is given above. Include test code with assertions.
+Implement a function that searches for a given value k in an array of integers. Do not assume the values are in order. If the value is found, the function returns the index of the value in the array; otherwise it returns -1. For example, for v = (-2, 4, 18, 6, -10) and k = 1, the function returns -1. and for k = 4 it returns 1. A declaration of the function is given above. Include test code.
 
 ## Exercise 5: Binary search (10 points)
 
@@ -57,7 +57,7 @@ int binarySearch(int a[], int size, int k);
 
 Implement a function that uses binary search to find a given value _k_ in an array of integers _a_ whose elements are in increasing order. If the value is found, the function returns the index of the value in the array; otherwise it returns -1. For example, for _a_ = (-2, 4, 5, 6, 8) and _k_ = 1, the function returns -1. For _k_ = 5 it returns 2. A declaration of the function is given above. Write your own implementation of binary search; do not use the search function available in the C++ standard library.
 
-Write test code that thoroughly tests your function. Express your tests using assertions.
+Write test code that thoroughly tests your function.
 
 ## Exercise 6: Sorting (10 points)
 
@@ -71,7 +71,7 @@ Develop your own sorting algorithm; do not use a predefined sort routine from th
 
 Implement a simple sorting algorithm rather than an efficient algorithm.
 
-Write code that thoroughly tests your function. Express your tests using assertions.
+Write code that thoroughly tests your function.
 
 ## Exercise 7: Comparison (10 points)
 
@@ -79,7 +79,7 @@ For this exercise, create 2 programs defined in files _slow.cpp_ and _fast.cpp_.
 
 In slow.cpp, generate a random array of size 200,000 and pass it to your sorting algorithm. Run the program and observe that it never ends. Press CTRL C to terminate the process.
 
-In fast.cpp, generate a random array of size 200,000 and pass it to the sort routine that is part of the C++ standard library. The following code shows how you would call the sort function on an array _a_ or size 200,000.
+In fast.cpp, generate a random array of size 200,000 and pass it to the sort routine that is part of the C++ standard library. The following code shows how you would call the sort function on an array _a_ of size 200,000.
 
 ~~~
 sort(a, a + 200000);
