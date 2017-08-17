@@ -1,3 +1,4 @@
+<!--
 ## Overview
 
 The purpose of this lab is to continue to practice using fundamental aspects of the C++ language.
@@ -8,6 +9,7 @@ This includes the following language elements.
 * while loop
 * for loop
 * do while loop
+-->
 
 ## Exercise 1: Complex boolean expressions (10 points)
 
