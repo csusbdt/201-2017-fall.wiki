@@ -53,6 +53,12 @@ You can vary the seed passed into _srand_ by calling the time function. Calling 
 srand(time(0));
 ~~~
 
+To use the _time_ function in your program, you need to include the ctime header as follows.
+
+~~~
+#include <ctime>
+~~~
+
 You'll need to call srand with the time function in order to get a different random number each time you run the program.
 
 ## Exercise 4: 'While' Loops
