@@ -1,4 +1,4 @@
-## Exercise 1: Debugging logic errors
+## Exercise 1: Debugging logic errors (10 points)
 
 The function minValue given below is supposed to return the smallest value that appears in an array; however, there is a logic error in the code. Fix it.
 
@@ -16,7 +16,7 @@ Hint: the function fails for some arrays; try to come up with an array that caus
 (returns a value that is not the minimum).
 
 
-## Exercise 2: Max value in an array
+## Exercise 2: Max value in an array (10 points)
 
 Provide an implementation of the _maximum_ function whose declaration is shown below. The first argument of the function is an array of int and the second argument is the number of ints that are in the array. The function returns the largest int that is in the array.
 ~~~
@@ -24,7 +24,7 @@ int maximum(int a[], int numberOfElements)
 ~~~
 
 
-## Exercise 3: Counting occurrences
+## Exercise 3: Counting occurrences (10 points)
 
 Implement the function _countOccurrences_ whose declaration appears below. The first argument of the function is an array _a_ of integers, the second argument _len_ is the number of elements in the array, and the third argument is an integer _k_. The function returns the number of times _k_ occurs in _a_.
 
@@ -33,14 +33,14 @@ int countOccurrences(int a[], int len, int k)
 ~~~
 
 
-## Exercise 4: Lucky arrays
+## Exercise 4: Lucky arrays (10 points)
 
 Implement a function that determines if an array of int is lucky. The function returns true if the array passed into it contains at least one 7 and no 13's; otherwise it returns false. A declaration of the function is shown below.
 ~~~
 bool isLucky(int a[], int len)
 ~~~
 
-## Exercise 5: Two dimensional arrays
+## Exercise 5: Two dimensional arrays (10 points)
 
 Implement a function that counts the number of negative integers in a two-dimensional array with 100 rows and 100 columns. The function takes a two-dimensional array of int and returns the number of negative numbers in it. A declaration of the function is shown below.
 
@@ -48,10 +48,9 @@ Implement a function that counts the number of negative integers in a two-dimens
 int countNegatives(int a[100][100]);
 ~~~
 
-## Exercise 6: Strictly increasing arrays
+## Exercise 6: Strictly increasing arrays (10 points)
 
 Write a function called _isStrictlyIncreasing_ that checks whether an array of integers contains values that are in strictly increasing order. A declaration of the function is shown below. The function returns true if the elements are in strictly increasing order; otherwise it returns false. For example, it will return true for (-2, 4, 5, 6, 8) and it will return false for (3, 4, 6, 6, 9).
 ~~~
 bool isStrictlyIncreasing(int a[], int len)
 ~~~
-
