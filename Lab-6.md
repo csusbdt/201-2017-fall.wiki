@@ -1,4 +1,4 @@
-## Exercise 1: Debugging exercise
+## Exercise 1: Debugging exercise (10 points)
 
 Define a lucky array as one that contains at least one 7.
 The following function was written to determine whether a given array of int is lucky.
@@ -26,14 +26,14 @@ int main(int argc, char * args[]) {
 ~~~
 
 
-## Exercise 2: Comparing arrays
+## Exercise 2: Comparing arrays (10 points)
 
 Write a function that checks whether two arrays are identical (contain exactly the same elements in the same order). A declaration of the function is shown below. The function returns true if the two arrays are identical; otherwise it returns false.
 ~~~
 bool areIdentical(int a[], int b[], int len)
 ~~~
 
-## Exercise 3: Summing across 2D arrays
+## Exercise 3: Summing across 2D arrays (10 points)
 
 Implement a function that computes the total sum of all values in a 2-dimensional array with 100 rows and 100 columns. The function takes a two-dimensional array of int and returns the total sum of all its values. A declaration of the function is shown below.
 
