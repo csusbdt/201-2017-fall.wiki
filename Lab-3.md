@@ -11,19 +11,19 @@ This includes the following language elements.
 * do while loop
 -->
 
-## Exercise 1: Complex boolean expressions (10 points)
+## Exercise 1: Modulo operator (10 points)
+
+Write a C++ program that prompts the user for an integer. The program reads the integer and displays "even number" if the number is even or "odd number" if the number is odd.
+
+Hint: use the modulo operator (%)
+
+## Exercise 2: Complex boolean expressions (10 points)
 
 Write a program that prompts the user to enter an integer.
 The program then prints "good number" if the number
 is even and greater than 100 or is odd and less than 50.
 Otherwise it prints "bad number".
 Solve the problem with a single _if-else_ statement.
-
-## Exercise 2: Modulo operator (10 points)
-
-Write a C++ program that prompts the user for an integer. The program reads the integer and displays "even number" if the number is even or "odd number" if the number is odd.
-
-Hint: use the modulo operator (%)
 
 ## Exercise 3: Random integers (10 points)
 
