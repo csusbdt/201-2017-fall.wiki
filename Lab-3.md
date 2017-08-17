@@ -61,17 +61,17 @@ To use the _time_ function in your program, you need to include the ctime header
 
 You'll need to call srand with the time function in order to get a different random number each time you run the program.
 
-## Exercise 4: 'While' Loops
+## Exercise 4: 'While' Loops (10 points)
 
 Write a C++ program that prints every integer between 330 and 550, inclusive.  Use a _while_ loop.
 
-## Exercise 5: 'For' Loops (10 points)
+## Exercise 5: 'Do While' Loops (10 points)
 
-Provide a solution to exercise 3 that uses a _for_ loop.
+Provide a solution to the previous exercise that uses a _do-while_ loop.
 
-## Exercise 6: 'Do While' Loops (10 points)
+## Exercise 6: 'For' Loops (10 points)
 
-Provide a solution to exercise 3 that uses a _do-while_ loop.
+Provide a solution to the previous exercise that uses a _for_ loop.
 
 ## Exercise 7: Guess-the-Number Game (10 points)
 
