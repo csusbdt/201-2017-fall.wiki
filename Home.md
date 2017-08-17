@@ -9,16 +9,16 @@
 
 | Meeting |    Date     |                Reading/Lecture                       |      Lab Activities/ Quizes    | 
 |:-------:|-------------|------------------------------------------------------|--------------------------------|
-|     1   | Sep 22      | [[Syllabus]]<br>[[Introduction]]<br>[[Command Line]] | [[Lab 1]]                      |
-|     2   | Sep 29      | [[Variables]]<br>[[Data types]]<br>[[Input/Output]]  | [[Lab 2]]                      |
-|     3   | Oct 6       | [[Conditions]]<br>[[Loops]]                          | [[Lab 3]]<br> Quiz(Command Line) |
-|     4   | Oct 13      | [[Functions]]<br>[[Code Styling]]<br>[[Scope]]       | [[Lab 4]]                      |
-|     5   | Oct 20      | [[Arrays]]                                           | [[Lab 5]]                      |
-|     6   | Oct 27      | [[Searching]]<br>[[Sorting]]                         | [[Lab 6]]                      |
+|     1   | Sep 22      | [[Syllabus]]<br>[[Introduction]]<br>[[Command Line]] | [[Lab 1]] (40 points)          |
+|     2   | Sep 29      | [[Variables]]<br>[[Data types]]<br>[[Input/Output]]  | [[Lab 2]] (60 points)          |
+|     3   | Oct 6       | [[Conditions]]<br>[[Loops]]<br>Quiz (command line)   | [[Lab 3]] (100 points)         |
+|     4   | Oct 13      | [[Functions]]<br>[[Code Styling]]<br>[[Scope]]       | [[Lab 4]] (70 points)          |
+|     5   | Oct 20      | [[Arrays]]                                           | [[Lab 5]] (60 points)          |
+|     6   | Oct 27      | [[Searching]]<br>[[Sorting]]                         | [[Lab 6]] (70 points)          |
 |     7   | Nov 3       | MIDTERM (25%)                                        | [[Makeup Lab]]                 |
 |         | Nov 10      | HOLIDAY                                              |                                |
-|     8   | Nov 17      | [[Vectors]]<br>[[fstream]]<br>[[Pointers]]           | [[Lab 7]]                      |
+|     8   | Nov 17      | [[Vectors]]<br>[[fstream]]<br>[[Pointers]]           | [[Lab 7]] (50 points)          |
 |         | Nov 24      | HOLIDAY                                              |                                |
-|     9   | Dec 1       | [[Classes]]                                          | [[Lab 8]]                      |
+|     9   | Dec 1       | [[Classes]]                                          | [[Lab 8]] (50 points)          |
 |    10   | Dec 4 (Mon) | [[Review]]                                           | Review session                 |
 |    11   | Dec 8       | FINAL EXAMINATION (40%)                              |                                |
