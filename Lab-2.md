@@ -57,7 +57,7 @@ Rearrange the files in farm2 so that the animal files go under the animals folde
 and the crop files go under the crops folder.
 Delete the files that do not represent either animals or crops.
 
-## Exercise 3: The _if_ Statement (10 points)
+## Exercise 3: The _if_ statement (10 points)
 
 Write a C++ program that prompts the user to enter a temperature.
 If the user enters a number greater than 85, then the program should print "Turn the AC on."
