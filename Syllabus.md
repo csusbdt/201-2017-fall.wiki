@@ -42,13 +42,13 @@ __DEADLINE:__ Lab assignments are due prior to the next lab session.
 
 In this course, you will complete a sequence of assignments, which I also refer to as labs. These assignments involve research, programming and problem solving. You will produce source code for each assignment. Source code is text that are in files. For each assignment, you will create a folder inside a Cloud9 workspace and place the source code files for the assignment in the assignment folder. The assignments can be completed using a Web browser with an Internet connection. If you don't own a computer or have an Internet connection, then you can work on lab computers in JB 359, JB 358 and JB 360.
 
-__IMPORTANT:__ Programs submitted with compilation errors receive no credit.
+__IMPORTANT:__ Programs submitted with compilation errors will receive no credit.
 
 Programs that are incorrect or do not solve the stated problem will lose some or all points.
 
 Assignments that are submitted before the deadline are eligible to receive a full score. Assignments submitted within one week (7 days) after the deadline are eligible to receive a maximum of 75% of the point value of the assignment. Assignments submitted more that one week after the deadline will not be accepted.
 
-Assignments can only be submitted once. After you are assigned a score for an assignment, it is final. Resubmission of assignments are not accepted.
+Assignments can only be submitted once. After you are assigned a score for an assignment, It is final. Resubmission of assignments are not accepted.
 
 You should do the programming assignments on your own without copying code from other students or outside sources. Presenting the work of others as your own work is called plagiarism. If you commit plagiarism, you will receive no credit for the work.
 
@@ -78,8 +78,8 @@ Assignments, quizzes and final exam have point values, which are shown on the co
 
 |  Percent | Grade |
 |----------|-------|
-| 95 - 100 | A     |
-| 90 - 94  | A-    |
+| 94 - 100 | A     |
+| 90 - 93  | A-    |
 | 87 - 89  | B+    |
 | 84 - 86  | B     |
 | 80 - 83  | B-    |
