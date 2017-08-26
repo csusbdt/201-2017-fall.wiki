@@ -6,7 +6,7 @@ Prerequisites:    Some exposure to programming
 Lecture Sec 12:   Friday 12:00 - 1:50, JB 140
 Lab Sec 13:       Friday 2:00 - 3:50, JB 358
 Lab Sec 14:       Friday 2:00 - 3:50, JB 359
-Textbook:         Big C++ by Cay Horstmann, any edition
+Textbook:         Big C++ by Cay Horstmann
 Website:          https://github.com/csusbdt/201-2017-fall/wiki
 Instructor:       Dr. David Turner
 Assistant:        Sheeraz Korai
