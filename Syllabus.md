@@ -76,6 +76,12 @@ Writing a program to produce required behavior is not good enough for a full sco
 
 Assignments, quizzes and final exam have point values, which are shown on the course schedule. Your percentage score will be computed by dividing the total of all points earned by the total possible points. The normal scale will be used to assign a letter grade.
 
+Quizes 15%
+Labs 20%
+Midterm 25%
+Final Examination 40%
+Extra Credit 5%
+
 |  Percent | Grade |
 |----------|-------|
 | 94 - 100 | A     |
