@@ -45,3 +45,6 @@ int addOne(int i) {
    return i + 1; 
 }
 ~~~
+
+So a name needs to be declared before it is used.
+
