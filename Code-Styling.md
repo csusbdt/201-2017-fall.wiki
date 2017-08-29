@@ -17,6 +17,6 @@ Writing a program to produce required behavior is not good enough for a full sco
 | Clear responsibilities | Are responsibilities of functions and classes clear and consistent with their names? Is the code structured to avoid reliance on side effects produced by functions? |
 | Necessary comments | Are comments included when needed? |
 | Unnecessary comments | Are superfluous comments omitted? |
-| Non-redundant | When 2 or more places inside a program need to perform the same activity, is that activity defined as a function and called as such from where it is needed? |
+| Non-redundant | When 2 or more places inside a program need to perform the same activity, is that activity defined as a function and called from where it is needed? |
 | Spelling | Are user-defined identifiers free of spelling errors? Are comments and other documentation free of spelling and grammatical errors? |
 
