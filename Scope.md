@@ -1,0 +1,3 @@
+The places in a program in which a name (of a variable, function, etc.) is visible is considered the scope of the name.
+For example, the variable `X` in the following code is ...
+
