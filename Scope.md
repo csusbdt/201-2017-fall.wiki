@@ -3,6 +3,8 @@ the places where that name is visible is referred to as the _scope_ of the name.
 For example, consider the following program.
 
 ~~~
+// The following code does not compile.
+
 int main() {
    int k = 3;
    cout << addOne(k); // prints 4
@@ -19,6 +21,8 @@ In the first way, you move the function so that it precedes the main function,
 which is shown in the following.
 
 ~~~
+// The following code compiles.
+
 int addOne(int i) { 
    return i + 1; 
 }
@@ -34,6 +38,7 @@ and information needed to call it (name, return type, parameters).  The definiti
 can then be done after code that calls it.  The following code illustrates this.
 
 ~~~
+// The following code compiles.
 int addOne(int i);
 
 int main() {
@@ -46,5 +51,21 @@ int addOne(int i) {
 }
 ~~~
 
-So a name needs to be declared before it is used.
+So a name is visible after it has been declared.
 
+Another role that is a part of scope is that a name is not visible outside of the code block in which it is defined.
+For example, the following code does not compile because `k` is visible only inside the code block comprising the main function.
+
+~~~
+// The following code does not compile.
+int addOne();
+
+int main() {
+   int k = 3;
+   cout << addOne();
+}
+
+int addOne() { 
+   return k + 1; // k is not visible here.
+}
+~~~
