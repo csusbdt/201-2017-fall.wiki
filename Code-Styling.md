@@ -1,5 +1,6 @@
+Program readability is important because real­-world programs are read over and over again in the process of fixing bugs and modifying adding new functionality.
 
-Writing a program to produce required behavior is not good enough for a full score in this class; you must also write code that is readable by humans. Program readability is important because real­-world programs are read over and over again in the process of fixing bugs and adding new functionality. Program readability will be evaluated according to the following set of criteria.
+Writing a program to produce required behavior is not good enough for a full score in this class; you must also write code that is readable by humans. Program readability will be evaluated according to the following set of criteria.
 
 ## Readability Criteria for Source Code
 
