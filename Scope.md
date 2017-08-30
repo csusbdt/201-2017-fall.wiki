@@ -69,3 +69,30 @@ int addOne() {
    return k + 1; // k is not visible here.
 }
 ~~~
+
+In general, a name is not visible outside of the code block in which it is declared.
+However, names are visible to code inside nested code blocks that are within the name's codeblock.
+For example, the following code compiles.
+
+~~~
+// The following code compiles.
+int main() {
+   int k = 3;
+   for (int i = 0; i < 3; ++i) {
+      cout << k + i;
+   }
+}
+~~~
+
+However, variables defined inside code blocks are not visible to code that sits above the code block.
+The following code fails to compile.
+
+~~~
+// The following code does not compile.
+int main() {
+   if (rand() < .5) {
+      int k = 3;
+   }
+   cout << k;   // k is not visible here.
+}
+~~~
