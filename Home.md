@@ -15,7 +15,7 @@
 |     4   | Oct 13      | [[Functions]]<br>[[Code Styling]]<br>[[Scope]]       | [[Lab 4]] (70 points)          |
 |     5   | Oct 20      | [[Arrays]]                                           | [[Lab 5]] (60 points)          |
 |     6   | Oct 27      | [[Searching]]<br>[[Sorting]]                         | [[Lab 6]] (70 points)          |
-|     7   | Nov 3       | MIDTERM (25%)                                        | [[Makeup Lab]]                 |
+|     7   | Nov 3       | MIDTERM (25%)                                        | Makeup Lab                     |
 |         | Nov 10      | HOLIDAY                                              |                                |
 |     8   | Nov 17      | [[Vectors]]<br>[[Classes]]                           | [[Lab 7]] (50 points)          |
 |         | Nov 24      | HOLIDAY                                              |                                |
