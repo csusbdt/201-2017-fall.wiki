@@ -17,7 +17,7 @@
 |     6   | Oct 27      | [[Searching]]<br>[[Sorting]]                         | [[Lab 6]] (70 points)          |
 |     7   | Nov 3       | MIDTERM (25%)                                        | [[Makeup Lab]]                 |
 |         | Nov 10      | HOLIDAY                                              |                                |
-|     8   | Nov 17      | [[Vectors]]<br>[[fstream]]<br>[[Pointers]]           | [[Lab 7]] (50 points)          |
+|     8   | Nov 17      | [[Vectors]]<br>[[Classes]]                           | [[Lab 7]] (50 points)          |
 |         | Nov 24      | HOLIDAY                                              |                                |
 |     9   | Dec 1       | [[Classes]]                                          | [[Lab 8]] (50 points)          |
 |    10   | Dec 4 (Mon) | [[Review]]                                           | Review session                 |
