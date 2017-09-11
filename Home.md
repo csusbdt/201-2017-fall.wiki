@@ -19,6 +19,6 @@
 |         | Nov 10      | HOLIDAY                                              |                                |
 |     8   | Nov 17      | [[Vectors]]<br>[[Classes]]                           | [[Lab 7]] (50 points)          |
 |         | Nov 24      | HOLIDAY                                              |                                |
-|     9   | Dec 1       | [[Classes]]<br>Review                                | [[Lab 8]] (50 points)          |
+|     9   | Dec 1       | [[Classes]]<br>REVIEW                                | [[Lab 8]] (50 points)          |
 |    10   | Dec 4 (Mon) | Office Hours                                         | No Lab                         |
 |    11   | Dec 8       | FINAL EXAMINATION (40%)                              |                                |
