@@ -1,9 +1,5 @@
-## TODO List
+## Announcements 
 
-* Starting from Lab 3, start each lab with a debugging exercise the previous lab.
-* Add a pointer problem.
-* Write a brief lecture on fstream and struct (to be covered before classes)
-* book
 * command line scripts
 
 
