@@ -7,7 +7,7 @@
 |:-------:|-------------|------------------------------------------------------|--------------------------------|
 |     1   | Sep 22      | [[Syllabus]]<br>[[Introduction]]<br>[[Command Line]] | [[Lab 1]] (40 points)          |
 |     2   | Sep 29      | [[Variables]]<br>[[Data types]]<br>[[Input/Output]]  | [[Lab 2]] (60 points)          |
-|     3   | Oct 6       | [[Conditions]]<br>[[Loops]]<br>Quiz (command line)   | [[Lab 3]] (100 points)         |
+|     3   | Oct 6       | [[Conditions]]<br>[[Loops]]<br>Quiz on Command lines (5%)| [[Lab 3]] (100 points)         |
 |     4   | Oct 13      | [[Functions]]<br>[[Code Styling]]<br>[[Scope]]       | [[Lab 4]] (70 points)          |
 |     5   | Oct 20      | [[Arrays]]                                           | [[Lab 5]] (60 points)          |
 |     6   | Oct 27      | [[Searching]]<br>[[Sorting]]                         | [[Lab 6]] (70 points)          |
