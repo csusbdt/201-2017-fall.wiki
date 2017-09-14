@@ -11,10 +11,12 @@
 |     4   | Oct 13      | [[Functions]]<br>[[Code Styling]]<br>[[Scope]]       | [[Lab 4]] (70 points)          |
 |     5   | Oct 20      | [[Arrays]]                                           | [[Lab 5]] (60 points)          |
 |     6   | Oct 27      | [[Searching]]<br>[[Sorting]]                         | [[Lab 6]] (70 points)          |
-|     7   | Nov 3       | MIDTERM (25%)                                        | Makeup Lab                     |
+|     7   | Nov 3       | MIDTERM (25%)                                        | Lecture: [[Vectors]]           |
+|         | Nov 3       | Lecture Hours: 15:00- 15:50 <br> [[Vectors]]         | No Lab Hours                   |
 |         | Nov 10      | HOLIDAY                                              |                                |
-|     8   | Nov 17      | [[Vectors]]<br>[[Classes]]                           | [[Lab 7]] (50 points)          |
+|     8   | Nov 12      | No Lecture <br> Lab 7 Due                            | [[Lab 7]] (50 points)          |
+|     9   | Nov 17      | [[Vectors]]<br>[[Classes]]                           |                                |
 |         | Nov 24      | HOLIDAY                                              |                                |
-|     9   | Dec 1       | [[Classes]]<br>REVIEW                                | [[Lab 8]] (50 points)          |
-|    10   | Dec 4 (Mon) | Office Hours                                         | No Lab                         |
-|    11   | Dec 8       | FINAL EXAMINATION (40%)                              |                                |
+|    10   | Dec 1       | [[Classes]] <br> REVIEW                              | [[Lab 8]] (50 points)          |
+|    11   | Dec 4 (Mon) | Office Hours                                         | No Lab                         |
+|    12   | Dec 8       | FINAL EXAMINATION (40%)                              |                                |
