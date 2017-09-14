@@ -12,7 +12,8 @@ Instructor:       Dr. David Turner
 Assistant:        Sheeraz Korai
 Email:            "David Turner" <dturner@csusb.edu>
                   "Sheeraz Korai" <sheerazwalid@gmail.com>
-Office hours:     David Turner: Mondays 1:00 - 4:00, Thursdays 3:00 - 4:00
+Office hours:     Monday and Wednesday, 2:00 - 4:00
+
 ~~~
 
 ## Course Format
