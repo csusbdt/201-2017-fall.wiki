@@ -11,7 +11,7 @@
 |     4   | Oct 13      | [[Functions]]<br>[[Code Styling]]<br>[[Scope]]       | [[Lab 4]] (70 points)          |
 |     5   | Oct 20      | [[Arrays]]                                           | [[Lab 5]] (60 points)          |
 |     6   | Oct 27      | [[Searching]]<br>[[Sorting]]                         | [[Lab 6]] (70 points)          |
-|     7   | Nov 3       | MIDTERM (25%)                                        | Lecture: [[Vectors]]           |
+|     7   | Nov 3       | MIDTERM (25%)                                        |                                |
 |         | Nov 3       | Lecture Hours: 15:00- 15:50 <br> [[Vectors]]         | No Lab Hours                   |
 |         | Nov 10      | HOLIDAY                                              |                                |
 |     8   | Nov 12      | No Lecture <br> Lab 7 Due                            | [[Lab 7]] (50 points)          |
