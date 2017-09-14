@@ -12,7 +12,7 @@
 |     5   | Oct 20      | [[Arrays]]                                           | [[Lab 5]] (60 points)          |
 |     6   | Oct 27      | [[Searching]]<br>[[Sorting]]                         | [[Lab 6]] (70 points)          |
 |     7   | Nov 3       | MIDTERM (25%)                                        |                                |
-|         | Nov 3       | Lecture Hours: 15:00- 15:50 <br> [[Vectors]]         | No Lab Hours                   |
+|         | Nov 3       | Lecture Hours: 3- 3:50 PM <br> [[Vectors]]           | No Lab Hours                   |
 |         | Nov 10      | HOLIDAY                                              |                                |
 |     8   | Nov 12      | Lab 7 Due by Noon                                    | [[Lab 7]] (50 points)          |
 |     9   | Nov 17      | [[Classes]]                                          | [[Lab 8]] (50 points)          |
