@@ -17,6 +17,6 @@
 |     8   | Nov 12      | Lab 7 Due by Noon                                    | [[Lab 7]] (50 points)          |
 |     9   | Nov 17      | [[Classes]]                                          | [[Lab 8]] (50 points)          |
 |         | Nov 24      | HOLIDAY                                              |                                |
-|    10   | Dec 1       | [[Classes]] <br> REVIEW                              | Makeup Lab                     |
+|    10   | Dec 1       | REVIEW                                               | Makeup Lab                     |
 |    11   | Dec 4 (Mon) | Office Hours                                         |                                |
 |    12   | Dec 8       | FINAL EXAMINATION (40%)                              |                                |
