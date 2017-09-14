@@ -14,9 +14,9 @@
 |     7   | Nov 3       | MIDTERM (25%)                                        |                                |
 |         | Nov 3       | Lecture Hours: 15:00- 15:50 <br> [[Vectors]]         | No Lab Hours                   |
 |         | Nov 10      | HOLIDAY                                              |                                |
-|     8   | Nov 12      | No Lecture <br> Lab 7 Due                            | [[Lab 7]] (50 points)          |
-|     9   | Nov 17      | [[Vectors]]<br>[[Classes]]                           |                                |
+|     8   | Nov 12      | Lab 7 Due by Noon                                    | [[Lab 7]] (50 points)          |
+|     9   | Nov 17      | [[Classes]]                                          | [[Lab 8]] (50 points)          |
 |         | Nov 24      | HOLIDAY                                              |                                |
-|    10   | Dec 1       | [[Classes]] <br> REVIEW                              | [[Lab 8]] (50 points)          |
-|    11   | Dec 4 (Mon) | Office Hours                                         | No Lab                         |
+|    10   | Dec 1       | [[Classes]] <br> REVIEW                              | Makeup Lab                     |
+|    11   | Dec 4 (Mon) | Office Hours                                         |                                |
 |    12   | Dec 8       | FINAL EXAMINATION (40%)                              |                                |
