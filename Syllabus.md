@@ -8,12 +8,8 @@ Lab Sec 13:       Friday 2:00 - 3:50, JB 358
 Lab Sec 14:       Friday 2:00 - 3:50, JB 359
 Textbook:         Big C++ by Cay Horstmann
 Website:          https://github.com/csusbdt/201-2017-fall/wiki
-Instructor:       Dr. David Turner
-Assistant:        Sheeraz Korai
-Email:            "David Turner" <dturner@csusb.edu>
-                  "Sheeraz Korai" <sheerazwalid@gmail.com>
+Instructor:       "Dr. David Turner" <dturner@csusb.edu>
 Office hours:     Monday and Wednesday, 2:00 - 4:00
-
 ~~~
 
 ## Course Format
