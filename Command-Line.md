@@ -176,10 +176,42 @@ int main(int argc, char * argv[]) {
 
 You can use the return value of programs to build scripts useful to system administration tasks.
 Assuming the code given above is stored in _success.cpp_,
-the following command displays _success_.
+the following commands display _success_.
 
 ~~~
-c++ success.cpp && ./a.out && echo success
+c++ success.cpp -o success
+./success || echo success
+~~~
+
+The character sequence `||` is interpreted as a _logical or_ operation
+subject to short circuiting.
+This means the command `A || B` results in one of the following three possibilities:
+
+1. program A runs and fails and program B runs and succeeds, 
+1. program A runs and fails and program B runs and fails,
+1. program A runs and succeeds and program B does not run.
+
+It will never be the case that program A runs and succeeds and program B runs.
+This behavior is referred to as _short circuiting_.
+
+In addition to short circuiting with _logical or_
+it is also possible to short circuit with _logical and_,
+which the following narrative goes into.
+
+The following program always fails.
+
+~~~
+int main(int argc, char * argv[]) {
+        return 1; // returning nonzero signals failed execution
+}
+~~~
+
+Assuming the code given above is stored in _fail.cpp_,
+the following commands do not display _This sentence is not echoed_.
+
+~~~
+c++ fail.cpp -o fail 
+./fail && echo This sentence is not echoed.
 ~~~
 
 The character sequence `&&` is interpreted as a _logical and_ operation
@@ -191,5 +223,4 @@ This means the command `A && B` results in one of the following three possibilit
 1. program A runs and fails and program B does not run.
 
 It will never be the case that program A runs and fails and program B runs.
-This behavior is referred to as short circuiting.
 
