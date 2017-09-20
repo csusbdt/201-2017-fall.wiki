@@ -4,12 +4,26 @@ When keyboards and monitors were first used in the early days of computers, all 
 
 ## Command line arguments
 
-C++ programs can access the arguments provided to the program when it is executed.
+C++ programs can access the arguments provided to it when executed.
 The following program displays the first argument provided to it.
 
 ~~~
+#include <cassert>
+#include <iostream>
 
+using namespace std;
+
+int main(int argc, char * argv[]) {
+        assert(argc > 1);
+        cout << argv[1] << endl;
+}
 ~~~
+
+The command named _echo_ displays its arguments.
+
+__Suggested Problem:__ Implement a version of the _echo_ command.
+
+You will have the tools to do this after completing [[Lab 5]] covering [[Arrays]].
 
 ## File system
 
@@ -140,7 +154,6 @@ You can accomplish this task using the following procedure.
 1. For each token, generate a list of filenames in the folder it identifies.
 1. For each filename, check to see if it is equal to argv[1]
 
-__Suggested Problem:__ Use the preceding algorithm to implement a version of the _which_ command.  
-(You will have the tools to do this after completing [[Lab 5]] covering [[Arrays]].)
+You will have the tools to do this after completing [[Lab 5]] covering [[Arrays]].
 
 
