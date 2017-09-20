@@ -159,6 +159,28 @@ You can accomplish this task using the following procedure.
 After completing [[Lab 5]] covering [[Arrays]] and using the following code as a basis,
 you will have the tools to solve this problem.
 
+~~~
+#include <iostream>
+
+using namespace std;
+
+int main(int argc, char * argv[]) {
+        const char * cmd = "ls";
+
+        FILE * pipe = popen(cmd, "r");
+        if (pipe == 0) {
+                cout << "error: " << strerror(errno) << endl;
+                return 1;
+        }
+
+        char c;
+        while (fread(&c, 1, 1, pipe) == 1) {
+                cout.put(c);
+        }
+        fclose(pipe);
+}
+~~~
+
 __Return Values__
 
 A program returns an integer on termination.
