@@ -108,23 +108,35 @@ __subcommands__
 
 Use back ticks to execute subcommands.
 The following _cat_ command contains a subcommand to display the pathname to an executable named _kronos_.
-I don't know how the _cat_ command actually works, but you can accomplish this task using the
-following procedure.
-
-1. Parse the environmental variable __PATHNAME__ into tokens delimited by semicolons.
-   These tokens will be absolute pathnames to folders containing executable files.
-1. For each token, generate a list of filenames in the folder it identifies.
-1. For each filename, check to see if it is equal to argv[1], 
-   which is the first argument to the command you are implementing.
-
-Suggested Problem: Use the preceding algorithm to implement a version of the _which_ command.  
-(You will have the tools to do this after learning
 
 ~~~
 cat `which kronos`
 ~~~
 
+The _cat_ command displays the contents of the file specified by its first argument.
+The _which_ command displays the pathname to the executable specified by its first argument.
+
+On my system, the above command displays the following,
+which is a script to open a wave file named _kronos.wav_.
+
 ~~~
 open /Users/turner/ambient-music/fourth/kronos.wav
 ~~~
+
+__Suggested Problem:__ Implement a version of the _which_ command.  
+
+on and on Unix systems is a colon.
+
+You can accomplish this task using the following procedure.
+
+1. Parse the environmental variable __PATHNAME__ into tokens delimited by 
+   semicolons (under Windows) or by colons (under OS X and Linux).
+   These tokens will be absolute pathnames to folders containing executable files.
+1. For each token, generate a list of filenames in the folder it identifies.
+1. For each filename, check to see if it is equal to argv[1] 
+   (the first argument to the _which_ command you are implementing).
+
+__Suggested Problem:__ Use the preceding algorithm to implement a version of the _which_ command.  
+(You will have the tools to do this after completing [[Lab 5]] covering [[Arrays]].)
+
 
