@@ -66,9 +66,19 @@ See [[Command Line]] for a description of the _echo_ command and the beginning o
 
 Implement a version of the _which_ command.
 
-See [[Command Line]] for a description of the _which_ command and an algorithm that implements it.
-You can use the following program as a starting point for solving this problem.
-This starter code demonstrates how to run a command and capture its output (the standard output stream `cout`).
+The _which_ command displays the pathname of an executable.
+See [[Command Line]] for additional context.
+
+You can accomplish this task using the following procedure.
+
+1. Parse the environmental variable __PATHNAME__ into tokens delimited by colons.
+   These tokens will be absolute pathnames to folders containing executable files.
+1. For each token, generate a list of filenames in the folder it identifies.
+1. For each filename, check to see if it is equal to argv[1].
+   If there is a match, print out the pathname to the folder followed by the filename.
+
+You also can use the following program as a starting point for solving this problem.
+This starter code demonstrates how to run a command and capture its output.
 
 ~~~
 #include <iostream>
