@@ -67,3 +67,5 @@ See [[Command Line]] for a description of the _echo_ command and the beginning o
 Implement a version of the _which_ command.
 
 See [[Command Line]] for a description of the _which_ command and an algorithm that implements it.
+You can use the following program as a starting point for solving this problem.
+This starter code demonstrates how to run a command and capture its output (the standard output stream `cout`).
