@@ -146,41 +146,6 @@ which is a script to open a wave file named _kronos.wav_.
 open /Users/turner/ambient-music/fourth/kronos.wav
 ~~~
 
-__Suggested Problem:__ Implement a version of the _which_ command.  
-
-You can accomplish this task using the following procedure.
-
-1. Parse the environmental variable __PATHNAME__ into tokens delimited by colons.
-   These tokens will be absolute pathnames to folders containing executable files.
-1. For each token, generate a list of filenames in the folder it identifies.
-1. For each filename, check to see if it is equal to argv[1].
-   If there is a match, print out the pathname to the folder followed by the filename.
-
-After completing [[Lab 5]] covering [[Arrays]] and using the following code as a basis,
-you will have the tools to solve this problem.
-
-~~~
-#include <iostream>
-
-using namespace std;
-
-int main(int argc, char * argv[]) {
-        const char * cmd = "ls";
-
-        FILE * pipe = popen(cmd, "r");
-        if (pipe == 0) {
-                cout << "error: " << strerror(errno) << endl;
-                return 1;
-        }
-
-        char c;
-        while (fread(&c, 1, 1, pipe) == 1) {
-                cout.put(c);
-        }
-        fclose(pipe);
-}
-~~~
-
 __Return Values__
 
 A program returns an integer on termination.
