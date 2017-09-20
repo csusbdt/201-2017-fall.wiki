@@ -51,6 +51,19 @@ int countNegatives(int a[100][100]);
 ## Exercise 6: Strictly increasing arrays (10 points)
 
 Write a function called _isStrictlyIncreasing_ that checks whether an array of integers contains values that are in strictly increasing order. A declaration of the function is shown below. The function returns true if the elements are in strictly increasing order; otherwise it returns false. For example, it will return true for (-2, 4, 5, 6, 8) and it will return false for (3, 4, 6, 6, 9).
+
 ~~~
 bool isStrictlyIncreasing(int a[], int len)
 ~~~
+
+##  Exercise 7: The _echo_ command
+
+Implement a version of the _echo_ command.
+
+See [[Command Line]] for a description of the _echo_ command and the beginning of a solution.
+
+##  Exercise 8: The _which_ command
+
+Implement a version of the _which_ command.
+
+See [[Command Line]] for a description of the _which_ command and an algorithm that implements it.
