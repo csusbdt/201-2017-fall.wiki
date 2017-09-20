@@ -100,4 +100,31 @@ __command history__
 
 Another helpful feature is called _command history_. This feature allows you to access a record of commands that you previously entered. Use the up and down arrow keys to scroll through the command history. Press enter at any previously entered command to run it again.
 
-\* The pathname appearing in the command `ls ~` is absolute because it does not need to know the current directory to compute the named object, which is the user's home directory in this case.
+__absolute pathnames__
+
+The pathname appearing in the command `ls ~` is absolute because it does not need to know the current directory to display the location of the named object, which is the user's home directory in this case.
+
+__subcommands__
+
+Use back ticks to execute subcommands.
+The following _cat_ command contains a subcommand to display the pathname to an executable named _kronos_.
+I don't know how the _cat_ command actually works, but you can accomplish this task using the
+following procedure.
+
+1. Parse the environmental variable __PATHNAME__ into tokens delimited by semicolons.
+   These tokens will be absolute pathnames to folders containing executable files.
+1. For each token, generate a list of filenames in the folder it identifies.
+1. For each filename, check to see if it is equal to argv[1], 
+   which is the first argument to the command you are implementing.
+
+Suggested Problem: Use the preceding algorithm to implement a version of the _which_ command.  
+(You will have the tools to do this after learning
+
+~~~
+cat `which kronos`
+~~~
+
+~~~
+open /Users/turner/ambient-music/fourth/kronos.wav
+~~~
+
