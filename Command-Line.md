@@ -165,8 +165,27 @@ A program returns an integer on termination.
 Returning zero indicates success.
 Returning nonzero indicates failure.
 Normally, programs return nonzero integer values corresponding to specific error states or line of code.
+
 The following program always succeeds.
 
 ~~~
+int main(int argc, char * argv[]) {
+        return 0;  // returning zero signals successful execution
+}
+~~~
+
+You can use the return value of programs to build scripts useful to system administration tasks.
+Assuming the code given above is stored in _success.cpp_,
+the following command displays _success_.
 
 ~~~
+c++ success.cpp && ./a.out && echo success
+~~~
+
+The character sequence `&&` is interpreted as a _logical and_ operation
+subject to short circuiting.
+This means that the expression `A && B` evaluates to one of the following three possibilities:
+A and B both succeed, A succeeds and B fails, and A fails and program B is not run.
+It will never be the case that program A fails and program B succeeds 
+because short circuiting keeps program B from running.
+
