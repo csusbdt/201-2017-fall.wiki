@@ -184,8 +184,12 @@ c++ success.cpp && ./a.out && echo success
 
 The character sequence `&&` is interpreted as a _logical and_ operation
 subject to short circuiting.
-This means that the expression `A && B` evaluates to one of the following three possibilities:
-A and B both succeed, A succeeds and B fails, and A fails and program B is not run.
-It will never be the case that program A fails and program B succeeds 
-because short circuiting keeps program B from running.
+This means the command `A && B` results in one of the following three possibilities:
+
+1. program A runs and succeeds and program B runs and succeeds, 
+1. program A runs and succeeds and program B fails,
+1. program A runs and fails and program B does not run.
+
+It will never be the case that program A runs and fails and program B runs.
+This behavior is referred to as short circuiting.
 
