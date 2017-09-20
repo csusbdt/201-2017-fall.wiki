@@ -69,3 +69,25 @@ Implement a version of the _which_ command.
 See [[Command Line]] for a description of the _which_ command and an algorithm that implements it.
 You can use the following program as a starting point for solving this problem.
 This starter code demonstrates how to run a command and capture its output (the standard output stream `cout`).
+
+~~~
+#include <iostream>
+
+using namespace std;
+
+int main(int argc, char * argv[]) {
+        const char * cmd = "ls";
+
+        FILE * pipe = popen(cmd, "r");
+        if (pipe == 0) {
+                cout << "error: " << strerror(errno) << endl;
+                return 1;
+        }
+
+        char c;
+        while (fread(&c, 1, 1, pipe) == 1) {
+                cout.put(c);
+        }
+        fclose(pipe);
+}
+~~~
