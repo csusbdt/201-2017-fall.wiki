@@ -152,7 +152,8 @@ You can accomplish this task using the following procedure.
 1. Parse the environmental variable __PATHNAME__ into tokens delimited by colons.
    These tokens will be absolute pathnames to folders containing executable files.
 1. For each token, generate a list of filenames in the folder it identifies.
-1. For each filename, check to see if it is equal to argv[1]
+1. For each filename, check to see if it is equal to argv[1].
+   If there is a match, print out the pathname to the folder followed by the filename.
 
 You will have the tools to do this after completing [[Lab 5]] covering [[Arrays]].
 
