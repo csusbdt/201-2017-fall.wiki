@@ -1,6 +1,6 @@
 ## Background
 
-When keyboards and monitors were first used in the early days of computers, all interaction with the computer was done by typing in characters and reading text displayed on the screen.  There were no mice and no graphics other than characters displayed on the screen.  You can still interact with computers in this way; it is done using a program referred to as a console or terminal window.  It turns out that this old style interface is very useful and frequently used to this day by programmers and system administrators.  This is especially true for Linux systems, which are the predominate operating system for hosting distributed computing resources on the Internet.  For this reason, in this course we will learn how to use the command line interface.
+When keyboards and monitors were first used in the early days of computers, all interaction with the computer was done by typing in characters and reading text displayed on the screen.  There were no mice and no graphics other than characters displayed on the screen.  You can still interact with computers in this way; it is done using a program referred to as a console or terminal window.  It turns out that this old style interface is very useful and frequently used to this day by programmers and system administrators.  This is especially true for Linux, which is the predominate operating system for hosting distributed computing resources on the Internet.  For this reason, in this course we will learn how to use the command line interface.
 
 ## File system
 
@@ -78,6 +78,8 @@ mkdir   | make directory                               | mkdir basics
 rmdir   | remove directory                             | rmdir basics
 echo    | display something                            | echo $PATH
 tree    | display a tree view of a folder              | tree .
+cat     | display the contents of a file               | cat ~/.bash_profile
+which   | display the pathname to a command            | which ls
 
 You also need to know how to use the following special symbols:
 
@@ -113,9 +115,6 @@ The following _cat_ command contains a subcommand to display the pathname to an 
 cat `which kronos`
 ~~~
 
-The _cat_ command displays the contents of the file specified by its first argument.
-The _which_ command displays the pathname to the executable specified by its first argument.
-
 On my system, the above command displays the following,
 which is a script to open a wave file named _kronos.wav_.
 
@@ -125,16 +124,12 @@ open /Users/turner/ambient-music/fourth/kronos.wav
 
 __Suggested Problem:__ Implement a version of the _which_ command.  
 
-on and on Unix systems is a colon.
-
 You can accomplish this task using the following procedure.
 
-1. Parse the environmental variable __PATHNAME__ into tokens delimited by 
-   semicolons (under Windows) or by colons (under OS X and Linux).
+1. Parse the environmental variable __PATHNAME__ into tokens delimited by colons.
    These tokens will be absolute pathnames to folders containing executable files.
 1. For each token, generate a list of filenames in the folder it identifies.
-1. For each filename, check to see if it is equal to argv[1] 
-   (the first argument to the _which_ command you are implementing).
+1. For each filename, check to see if it is equal to argv[1]
 
 __Suggested Problem:__ Use the preceding algorithm to implement a version of the _which_ command.  
 (You will have the tools to do this after completing [[Lab 5]] covering [[Arrays]].)
