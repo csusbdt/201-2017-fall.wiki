@@ -159,4 +159,14 @@ You can accomplish this task using the following procedure.
 After completing [[Lab 5]] covering [[Arrays]] and using the following code as a basis,
 you will have the tools to solve this problem.
 
+__Return Values__
 
+A program returns an integer on termination.
+Returning zero indicates success.
+Returning nonzero indicates failure.
+Normally, programs return nonzero integer values corresponding to specific error states or line of code.
+The following program always succeeds.
+
+~~~
+
+~~~
