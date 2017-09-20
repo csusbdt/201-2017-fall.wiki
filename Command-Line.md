@@ -79,6 +79,7 @@ ls /Users/fred/temp
 ~~~
 
 __Challenge:__
+
 Provide an example of an absolute path that does not start with a slash.
 Answer given below*.
 
@@ -127,7 +128,7 @@ Another helpful feature is called _command history_. This feature allows you to 
 
 __absolute pathnames__
 
-The pathname appearing in the command `ls ~` is absolute because it does not need to know the current directory to display the location of the named object, which is the user's home directory in this case.
+\* The pathname appearing in the command `ls ~` is absolute because it does not need to know the current directory to display the location of the named object, which is the user's home directory in this case.
 
 __subcommands__
 
