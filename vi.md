@@ -66,3 +66,5 @@ The remainder of this page includes additional functionality that I commonly use
 | a       | add characters      | a | enters into insert mode after current character |
 | A       | add characters at end of line | A | enters into insert mode at the end of the line |
 | !q      | discard changes and quit | !q | quits without saving changes to file system |
+| :e      | edit a different file | :e sam.cpp | if there are no pending changes, opens _sam.cpp_ in editor |
+| :e#     | edit previous file | :e# | if you used `:e` to open a different file, returns to the previous file |
