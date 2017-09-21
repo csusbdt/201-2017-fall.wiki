@@ -65,3 +65,4 @@ The remainder of this page includes additional functionality that I commonly use
 | O       | open new line above | O | inserts new line above current line and enters insert mode |
 | a       | add characters      | a | enters into insert mode after current character |
 | A       | add characters at end of line | A | enters into insert mode at the end of the line |
+| !q      | discard changes and quit | !q | quits without saving changes to file system |
