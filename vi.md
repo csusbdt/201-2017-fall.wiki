@@ -68,3 +68,4 @@ The remainder of this page includes additional functionality that I commonly use
 | !q      | discard changes and quit | !q | quits without saving changes to file system |
 | :e      | edit a different file | :e sam.cpp | if there are no pending changes, opens _sam.cpp_ in editor |
 | :e#     | edit previous file | :e# | if you used `:e` to open a different file, returns to the previous file |
+| v       | visual mode | v | enters into visual mode to highlight text; follow by `c` to copy or `x` to cut |
