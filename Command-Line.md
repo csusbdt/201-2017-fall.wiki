@@ -30,7 +30,8 @@ int main(int argc, char * argv[]) {
 ~~~
 
 Create a text file in your home directory named _echo.cpp_
-that contains the above source code.  (See [[vi]].)
+that contains the above source code. 
+(See [[vi]] to learn one way to do this.)
 
 Compile the program with the following command.
 
