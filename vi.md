@@ -58,6 +58,8 @@ The remainder of this page includes additional functionality that I commonly use
 | u       | undo             | u<br>4u   | undo previous action<br>undo previous 4 actions  |
 | 0       | go to start of line | 0 | goes to start of line |
 | $       | go to end of line | $ | goes to end of line |
+| b       | go to beginning of word | b| goes to start of word |
+| e       | go to end of word | e | goes to end of word |
 | ~       | toggle case | ~ | toggles the case of a letter character |
 | o       | open new line below | o | inserts new line after current line and enters insert mode |
 | O       | open new line above | O | inserts new line above current line and enters insert mode |
