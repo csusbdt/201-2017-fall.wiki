@@ -1,1 +1,36 @@
 vi (pronounced vee eye) is a text editor that you can use to create and modify character files.
+
+To create a new file named main.cpp in your current directory, run the following command.
+
+~~~
+vi main.cpp
+~~~
+
+__changing modes__
+
+When you start vi as above, you are in command mode.
+Press _i_ to leave command mode and enter insert mode.
+You can now insert text into the file.
+After entering text, press the escape key to leave insert mode and return to command mode.
+
+__saving__
+
+Changes to file contents that you see in the editor are not automatically saved into the file system.
+To save changes, open the vi command prompt by entering a colon.
+The colon appears at the bottom of the window with the cursor.
+Keyboard input will now appear after the colon.
+To save, enter a _w_ at the command prompt (press the w key and then the enter key).
+
+__quitting__
+
+To quit vi, enter `:q`.
+
+__saving and quitting__
+
+To save and quit, enter `:wq`.
+
+You now have all you need to create and edit files using vi.
+However, you may want to make use of additional functionality,
+which you can get by searching the internet.
+The remainder of this page includes additional functionality that I commonly use.
+
