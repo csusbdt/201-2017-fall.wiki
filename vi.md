@@ -31,6 +31,15 @@ __saving and quitting__
 
 To save and quit, enter `:wq`.
 
+The following table summarizes the basic functionality covered to this point.
+
+| command |   description    | example   | result                                      |
+|---------|------------------|-----------|---------------------------------------------|
+| i       | insert | x<br>3x   | deletes 1 character<br>deletes 3 characters |
+| :w      | write  | :w | writes changes to file system |
+| :q      | quit   | :q | quits vi if there are no pending changes |
+| :wq     | write and quit | writes changes to file system and quits vi |
+
 You now have all you need to create and edit files using vi.
 However, you may want to make use of additional functionality,
 which you can get by searching the internet.
@@ -42,6 +51,7 @@ The remainder of this page includes additional functionality that I commonly use
 |---------|------------------|-----------|---------------------------------------------|
 | x       | delete character | x<br>3x   | deletes 1 character<br>deletes 3 characters |
 | dw      | delete word      | dw<br>2dw | deletes 1 word<br>deletes 2 words           |
+| u       | undo             | u<br>4u   | undo previous action<br>undo previous 4 actions  |
 | 0       | go to start of line | 0 | goes to start of line |
 | $       | go to end of line | $ | goes to end of line |
 | ~       | toggle case | ~ | toggles the case of a letter character |
