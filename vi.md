@@ -54,6 +54,9 @@ The remainder of this page includes additional functionality that I commonly use
 | d<space>| delete character | d<space>  | same as x command |
 | dw      | delete word      | dw<br>2dw | cuts 1 word into memory<br>cuts 2 words into memory           |
 | dd      | delete line | dd<br>4dd | cuts one line into memory<br>cuts 4 lines into memory |
+| y<space>| yank character | y<space>  | copies 1 character into memory |
+| yw      | yank word      | yw<br>2yw | copies 1 word into memory<br>copies 2 words into memory           |
+| yy      | yank line | yy<br>4yy | copies one line into memory<br>copies 4 lines into memory |
 | p       | paste from memory | p | pastes from memory |
 | u       | undo             | u<br>4u   | undo previous action<br>undo previous 4 actions  |
 | 0       | go to start of line | 0 | goes to start of line |
@@ -68,4 +71,4 @@ The remainder of this page includes additional functionality that I commonly use
 | !q      | discard changes and quit | !q | quits without saving changes to file system |
 | :e      | edit a different file | :e sam.cpp | if there are no pending changes, opens _sam.cpp_ in editor |
 | :e#     | edit previous file | :e# | if you used `:e` to open a different file, returns to the previous file |
-| v       | visual mode | v | enters into visual mode to highlight text; follow by `c` to copy or `x` to cut |
+| v       | visual mode | v | enters into visual mode to highlight text; follow by `y` to copy or `x` to cut |
