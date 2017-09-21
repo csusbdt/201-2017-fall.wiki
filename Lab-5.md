@@ -56,11 +56,13 @@ Write a function called _isStrictlyIncreasing_ that checks whether an array of i
 bool isStrictlyIncreasing(int a[], int len)
 ~~~
 
+
 ##  Exercise 7: The _echo_ command
 
 Implement a version of the _echo_ command.
 
-See [[Command Line]] for a description of the _echo_ command and the beginning of a solution.
+See [Command Line, section Command line arguments](Command-Line#command-line-arguments) for a description of the _echo_ command and the beginning of a solution.
+
 
 ##  Exercise 8: The _which_ command
 
