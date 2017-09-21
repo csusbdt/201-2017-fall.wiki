@@ -7,25 +7,52 @@ it reads commands that you type in, such as _echo_,
 and executes a corresponding program.
 The command _echo_ is a program that displays the command line arguments used to run it.
 
-__Before reading further,__ open a terminal window and enter the following command.
+__If you have the time,__ open a terminal window and enter the following command.
 
 ~~~
 echo hello
 ~~~
 
 The above command will run a program that displays the word _hello_.
-The following source code is a partial implementation of the echo command.
+The following source code is a partial implementation of the echo command
+written in the C++ language.
 
 ~~~
+#include <iostream>
 
+int main(int argc, char * argv[]) {
+    std::cout << argv[1] << "\n";  // two output operations to the standard 
+                                   // output stream, evaluated left to right
+                                   // By default, C++ compilers assign the 
+                                   // standard output stream to the console window.
+    return 0;
+}
 ~~~
 
-The program will run and display its
+Create a text file in your home directory named _echo.cpp_
+that contains the above source code.  (See [[vi]].)
 
-The terminal window itself is a program that is runnable from the command line (_bash_ on my OS X). For this reason, in this course we will learn how to use the command line interface.
+Compile the program with the following command.
 
-The command line is accessible through a terminal window.
-At a displayed prompt, the user runs programs by entering commands.
+~~~
+c++ echo.cpp -o myecho
+~~~
+
+This generates an executable named _echo_ in your current directory.
+Run this executable by entering its pathname in the file system as follows.
+
+~~~
+./myecho hello
+~~~
+
+Verify that the program echos the word hello and any other word you use.
+Observe that myecho is only a partial implementation of the echo command
+by entering more than one argument.
+
+~~~
+echo x x    # prints "x x"
+myecho x x  # prints "x"
+~~~
 
 ## Command line arguments
 
