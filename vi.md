@@ -1,3 +1,5 @@
+## Basic functionality
+
 vi (pronounced vee eye) is a text editor that you can use to create and modify character files.
 
 To create a new file named main.cpp in your current directory, run the following command.
@@ -34,3 +36,16 @@ However, you may want to make use of additional functionality,
 which you can get by searching the internet.
 The remainder of this page includes additional functionality that I commonly use.
 
+## Additional functionality
+
+| command |   description    | example   | result                                      |
+|---------|------------------|-----------|---------------------------------------------|
+| x       | delete character | x<br>3x   | deletes 1 character<br>deletes 3 characters |
+| dw      | delete word      | dw<br>2dw | deletes 1 word<br>deletes 2 words           |
+| 0       | go to start of line | 0 | goes to start of line |
+| $       | go to end of line | $ | goes to end of line |
+| ~       | toggle case | ~ | toggles the case of a letter character |
+| o       | open new line below | o | inserts new line after current line and enters insert mode |
+| O       | open new line above | O | inserts new line above current line and enters insert mode |
+| a       | add characters      | a | enters into insert mode after current character |
+| A       | add characters at end of line | A | enters into insert mode at the end of the line |
