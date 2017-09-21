@@ -1,6 +1,31 @@
 ## Background
 
-When keyboards and monitors were first used in the early days of computers, all interaction with the computer was done by typing in characters and reading text displayed on the screen.  There were no mice and no graphics other than characters displayed on the screen.  You can still interact with computers in this way; it is done using a program referred to as a console or terminal window.  It turns out that this old style interface is very useful and frequently used to this day by programmers and system administrators.  This is especially true for Linux, which is the predominate operating system for hosting distributed computing resources on the Internet.  For this reason, in this course we will learn how to use the command line interface.
+When keyboards and monitors were first used in the early days of computers, all interaction with the computer was done by typing in characters and reading text displayed on the screen.  There were no mice and no graphics other than characters displayed on the screen.  You can still interact with computers in this way; it is done using a program referred to as a console or terminal window.  It turns out that this old style interface is very useful and frequently used to this day by programmers and system administrators.  This is especially true for Linux, which is the predominate operating system for hosting distributed computing resources on the Internet.  
+
+The terminal window is a command line interpreter;
+it reads commands that you type in, such as _echo_,
+and executes a corresponding program.
+The command _echo_ is a program that displays the command line arguments used to run it.
+
+__Before reading further,__ open a terminal window and enter the following command.
+
+~~~
+echo hello
+~~~
+
+The above command will run a program that displays the word _hello_.
+The following source code is a partial implementation of the echo command.
+
+~~~
+
+~~~
+
+The program will run and display its
+
+The terminal window itself is a program that is runnable from the command line (_bash_ on my OS X). For this reason, in this course we will learn how to use the command line interface.
+
+The command line is accessible through a terminal window.
+At a displayed prompt, the user runs programs by entering commands.
 
 ## Command line arguments
 
