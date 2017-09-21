@@ -50,8 +50,11 @@ The remainder of this page includes additional functionality that I commonly use
 
 | command |   description    | example   | result                                      |
 |---------|------------------|-----------|---------------------------------------------|
-| x       | delete character | x<br>3x   | deletes 1 character<br>deletes 3 characters |
-| dw      | delete word      | dw<br>2dw | deletes 1 word<br>deletes 2 words           |
+| x       | delete character | x<br>3x   | cuts 1 character into memory<br>cuts 3 characters into memory |
+| d<space>| delete character | d<space>  | same as x command |
+| dw      | delete word      | dw<br>2dw | cuts 1 word into memory<br>cuts 2 words into memory           |
+| dd      | delete line | dd<br>4dd | cuts one line into memory<br>cuts 4 lines into memory |
+| p       | paste from memory | p | pastes from memory |
 | u       | undo             | u<br>4u   | undo previous action<br>undo previous 4 actions  |
 | 0       | go to start of line | 0 | goes to start of line |
 | $       | go to end of line | $ | goes to end of line |
