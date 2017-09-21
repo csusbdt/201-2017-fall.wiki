@@ -36,9 +36,10 @@ The following table summarizes the basic functionality covered to this point.
 | command |   description    | example   | result                                      |
 |---------|------------------|-----------|---------------------------------------------|
 | i       | insert | x<br>3x   | deletes 1 character<br>deletes 3 characters |
+| esc     | escape insert mode | esc | returns to command mode if you are in insert mode |
 | :w      | write  | :w | writes changes to file system |
 | :q      | quit   | :q | quits vi if there are no pending changes |
-| :wq     | write and quit | writes changes to file system and quits vi |
+| :wq     | write and quit | :wq | writes changes to file system and quits vi |
 
 You now have all you need to create and edit files using vi.
 However, you may want to make use of additional functionality,
