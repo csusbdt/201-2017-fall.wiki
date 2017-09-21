@@ -51,8 +51,8 @@ Observe that myecho is only a partial implementation of the echo command
 by entering more than one argument.
 
 ~~~
-echo x x    # prints "x x"
-myecho x x  # prints "x"
+echo x x    # prints x x
+myecho x x  # prints x
 ~~~
 
 ## Command line arguments
