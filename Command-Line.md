@@ -24,10 +24,10 @@ written in the C++ language.
 #include <iostream>
 
 int main(int argc, char * argv[]) {
-    std::cout << argv[1] << "\n";  // two output operations to the standard 
-                                   // output stream, evaluated left to right
-                                   // By default, C++ compilers assign the 
-                                   // standard output stream to the console window.
+    std::cout << argv[1] << "\n";  // These are two output operations to the standard 
+                                   // output stream, evaluated left to right.
+                                   // By default, the standard output stream
+                                   // is assigned to the console window at runtime.
     return 0;
 }
 ~~~
