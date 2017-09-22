@@ -1,6 +1,6 @@
 ## Announcements 
 
-* command line scripts
+* read material for meetings 1 and 2 prior to meeting 2
 
 
 | Meeting |    Date     |                Reading/Lecture                       |      Lab Activities/ Quizes    | 
