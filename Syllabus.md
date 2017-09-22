@@ -6,11 +6,27 @@ Prerequisites:    Some exposure to programming
 Lecture Sec 12:   Friday 12:00 - 1:50, JB 140
 Lab Sec 13:       Friday 2:00 - 3:50, JB 358
 Lab Sec 14:       Friday 2:00 - 3:50, JB 359
-Textbook:         Big C++ by Cay Horstmann (recommended text, any edition)
 Website:          https://github.com/csusbdt/201-2017-fall/wiki
 Instructor:       "Dr. David Turner" <dturner@csusb.edu>
 Office hours:     Monday and Wednesday, 2:00 - 4:00
 ~~~
+
+## Textbook
+
+If you learn well with a classic hardcopy text, then Big C++ by Cay Horstmann is good
+and may be used in CSE 202, depending on the instructor.
+There are many alternatives so if you already own a textbook covering C++ that you are satisfied with,
+then use that.
+
+Regardless of whether you have a hardcopy text,
+I recommend [http://www.cplusplus.com/](http://www.cplusplus.com/)
+for documentation on the C++ language.
+There are valid alternatives so feel free to search for others.
+
+[Stackoverflow](https://stackoverflow.com/) is an online resource widely 
+used by computer programmers to get answers to technical questions.
+This site may come in handy for you at some point.
+
 
 ## Course Format
 
