@@ -13,18 +13,23 @@ Office hours:     Monday and Wednesday, 2:00 - 4:00
 
 ## Textbook
 
+The focus of the course is on learning a computer language called C++.
+In addition to the lecture notes posted in this site, you will also need to refer to
+other sources of information about C++. 
+
 If you learn well with a classic hardcopy text, then Big C++ by Cay Horstmann is good
 and may be used in CSE 202, depending on the instructor.
 There are many alternatives so if you already own a textbook covering C++ that you are satisfied with,
 then use that.
 
-Regardless of whether you have a hardcopy text,
+Whether you have a hardcopy text or not,
 I recommend [http://www.cplusplus.com/](http://www.cplusplus.com/)
 for documentation on the C++ language.
 There are valid alternatives so feel free to search for others.
 
-[Stackoverflow](https://stackoverflow.com/) is an online resource widely 
+Also, [Stackoverflow](https://stackoverflow.com/) is an online resource widely 
 used by computer programmers to get answers to technical questions.
+It contains a lot of material on the C++ language.
 This site may come in handy for you at some point.
 
 
