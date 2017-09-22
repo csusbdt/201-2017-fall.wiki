@@ -66,13 +66,11 @@ C++ programs can access the arguments provided to it when executed.
 The following program displays the first argument provided to it.
 
 ~~~
-#include <cassert>
 #include <iostream>
 
 using namespace std;
 
 int main(int argc, char * argv[]) {
-        assert(argc > 1);
         cout << argv[1] << endl;
 }
 ~~~
