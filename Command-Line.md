@@ -7,7 +7,10 @@ it reads commands that you type in, such as _echo_,
 and executes a corresponding program.
 The command _echo_ is a program that displays the command line arguments used to run it.
 
-__If you have the time,__ open a terminal window and enter the following command.
+To better grasp material you read for this course,
+it's important to verify your understanding by running experiments.
+This is a good time to start building this habit.
+At this point, I suggest that you open a terminal window and enter the following command.
 
 ~~~
 echo hello
@@ -31,7 +34,9 @@ int main(int argc, char * argv[]) {
 
 Create a text file in your home directory named _echo.cpp_
 that contains the above source code. 
-(See [[vi]] to learn one way to do this.)
+You'll need a text editor to do this.
+The editor that I use is [[vi]].
+There are other built-in editors, such as _emacs_, _nano_ and _pico_.
 
 Compile the program with the following command.
 
