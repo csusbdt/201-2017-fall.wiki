@@ -48,10 +48,9 @@ Attendance in the weekly lab sessions is required.  Before attending the lab ses
 * Learn how to use the Linux command line interface.
 * Learn how to use flow control constructs.
 * Learn how to use functions.
-* Learn how to devise algorithms that solve computing problems.
 * Learn how to use arrays.
 * Learn how to create user-defined datatypes called classes.
-* Learn how to verify program correctness with test code.
+* Learn how to devise algorithms that solve computing problems.
 
 ## Assignments/Labs
 
