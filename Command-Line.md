@@ -160,6 +160,7 @@ echo    | display something                            | echo $PATH
 tree    | display a tree view of a folder              | tree .
 cat     | display the contents of a file               | cat ~/.bash_profile
 which   | display the pathname to a command            | which ls
+touch   | change access info                           | touch hello.txt
 
 You also need to know how to use the following special symbols:
 
