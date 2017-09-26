@@ -36,7 +36,7 @@ The following table summarizes the basic functionality covered to this point.
 | command |   description    | example   | result                                      |
 |---------|------------------|-----------|---------------------------------------------|
 | i       | insert | x<br>3x   | deletes 1 character<br>deletes 3 characters |
-| esc     | escape | esc | returns to command mode if you are in insert mode |
+| &lt;esc>| escape | esc | returns to command mode if you are in insert mode |
 | :w      | write  | :w | writes changes to file system |
 | :q      | quit   | :q | quits vi if there are no pending changes |
 | :wq     | write and quit | :wq | writes changes to file system and quits vi |
@@ -51,7 +51,7 @@ The remainder of this page includes additional functionality that I commonly use
 | command |   description    | example   | result                                      |
 |---------|------------------|-----------|---------------------------------------------|
 | x       | delete character | x<br>3x   | cuts 1 character into memory<br>cuts 3 characters into memory |
-| d<space>| delete character | d<space>  | same as x command |
+| d&lt;space>| delete character | d<space>  | same as x command |
 | dw      | delete word      | dw<br>2dw | cuts 1 word into memory<br>cuts 2 words into memory           |
 | dd      | delete line | dd<br>4dd | cuts one line into memory<br>cuts 4 lines into memory |
 | y<space>| yank character | y<space>  | copies 1 character into memory |
