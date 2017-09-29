@@ -65,7 +65,7 @@ int main () {
   cout << s;  // Prints "hi bob".
 
   // Use substr(start_index, number_of_chars) to extract substrings.
-  cout << s.substr(3, 0); // Prints "bo".
+  cout << s.substr(3, 2); // Prints "bo".
   return 0;
 }
 ~~~
