@@ -117,7 +117,7 @@ int k = 3;
 cout << k--;
 cout << 4 * --k;
 cout << 3 * k--;
-cout << --k;
+cout << 7 - ++k;
 ~~~
 
 <!--
