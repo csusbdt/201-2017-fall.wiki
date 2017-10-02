@@ -1,6 +1,6 @@
 ## Announcements 
 
-* Read material for meetings 1 and 2 prior to meeting 2.
+* Read material for meeting 3 prior to meeting 3.
 * Attendance in lectures and labs is required. Classwork done in lectures counts for 10% of grade.
 
 
