@@ -109,7 +109,7 @@ and so on
 ## Exercise 10: Analyzing prefix and postfix notation (10 points)
 
 Determine what the following code prints.
-Start by reading and analysizing the code and writing down what you think the code will print.
+Start by reading and analyzing the code and writing down what you think the code will print.
 Then create a small program to test whether you are correct.
 
 ~~~
