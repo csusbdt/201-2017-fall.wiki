@@ -106,6 +106,21 @@ and so on
 */
 ~~~~
 
+## Exercise 10: Analyzing prefix and postfix notation (10 points)
+
+Determine what the following code prints.
+Start by reading and analysizing the code and writing down what you think the code will print.
+Then create a small program to test whether you are correct.
+
+~~~
+int k = 3;
+cout << k--;
+cout << 4 * --k;
+cout << 3 * k--;
+cout << --k;
+~~~
+
+<!--
 ## Exercise 10: Factoring numbers (10 points)
 
 Write a console program that asks the user to enter a positive integer greater than 1. The program computes the prime factors of the number and prints them. For example, if the user enters 100, the program displays 2 2 5 5.
@@ -113,3 +128,4 @@ Write a console program that asks the user to enter a positive integer greater t
 Develop 8 test cases and verify that your program runs correctly for them. The test cases should contain some prime numbers as well as non-prime numbers. Include tests for edge cases, such as the numbers 2 (the first prime) and 4 (the first non-prime).
 
 Include a description of your test cases in a multi-line comment near the top of your source code. Make sure the comment is nicely organized and easy to read and understand.
+-->
