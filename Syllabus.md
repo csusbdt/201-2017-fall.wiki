@@ -8,7 +8,7 @@ Lab Sec 13:       Friday 2:00 - 3:50, JB 358
 Lab Sec 14:       Friday 2:00 - 3:50, JB 359
 Website:          https://github.com/csusbdt/201-2017-fall/wiki
 Instructor:       "Dr. David Turner" <dturner@csusb.edu>
-Office hours:     Monday and Wednesday, 2:00 - 4:00
+Office hours:     Monday and Wednesday, 2:00 - 4:00, JB 340
 ~~~
 
 ## Textbook
