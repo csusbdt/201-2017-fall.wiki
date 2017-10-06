@@ -84,6 +84,9 @@ This starter code demonstrates how to run the _ls_ command and capture its outpu
 
 ~~~
 #include <iostream>
+#include <fstream>
+#include <cerrno>
+#include <cstring>
 
 using namespace std;
 
