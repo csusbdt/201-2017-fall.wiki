@@ -80,7 +80,7 @@ You can accomplish this task using the following procedure.
    If there is a match, print out the pathname to the folder followed by the filename.
 
 You also can use the following program as a starting point for solving this problem.
-This starter code demonstrates how to run a command and capture its output.
+This starter code demonstrates how to run the _ls_ command and capture its output.
 
 ~~~
 #include <iostream>
