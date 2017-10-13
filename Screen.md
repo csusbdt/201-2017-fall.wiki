@@ -16,6 +16,10 @@ To do this, create file _~/.screenrc_ with the following contents.
 
     startup_message off
 
+You can create this file with a text editor or you can create it with the following command.
+
+   echo "startup_message off" > ~/.screenrc
+
 Here are the screen commands I use:
 
 command        | description
