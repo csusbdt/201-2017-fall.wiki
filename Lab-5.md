@@ -56,7 +56,7 @@ Write a function called _isStrictlyIncreasing_ that checks whether an array of i
 bool isStrictlyIncreasing(int a[], int len)
 ~~~
 
-
+<!--
 ##  Exercise 7: The _echo_ command
 
 Implement a version of the _echo_ command.
@@ -106,3 +106,4 @@ int main(int argc, char * argv[]) {
         fclose(pipe);
 }
 ~~~
+-->
