@@ -73,7 +73,7 @@ See [[Command Line]] for additional context.
 
 You can accomplish this task using the following procedure.
 
-1. Parse the environmental variable __PATHNAME__ into tokens delimited by colons.
+1. Parse the environmental variable __PATH__ into tokens delimited by colons.
    These tokens will be absolute pathnames to folders containing executable files.
 1. For each token, generate a list of filenames in the folder it identifies.
 1. For each filename, check to see if it is equal to argv[1].
