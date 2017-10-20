@@ -49,7 +49,7 @@ b[3] = 3.14;
 In addition to arrays with one dimension, you can also have arrays of 2 or more dimensions.  The following illustrates how to define a 2-dimensional array _a_ of _int_ initialized to all zeros.  In this example, _a_ has 30 rows and 40 columns.
 
 ~~~
-int a[30][40] = { 0 };
+int a[30][40] = { 0 };  // 30 rows, 40 columns
 ~~~
 
 The following code checks that each value in _a_ is a zero.
