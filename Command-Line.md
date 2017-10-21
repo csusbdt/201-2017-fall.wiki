@@ -5,9 +5,9 @@ When keyboards and monitors were first used in the early days of computers, all 
 The terminal window is a command line interpreter;
 it reads commands that you type in, such as _echo_,
 and executes a corresponding program.
-The command _echo_ is a program that displays the command line arguments used to run it.
+The command _echo_ is a program that displays its runtime command line arguments.
 
-To better grasp material you read for this course,
+To better grasp the material you read for this course,
 it's important to verify your understanding by running experiments.
 This is a good time to start building this habit.
 At this point, I suggest that you open a terminal window and enter the following command.
@@ -32,6 +32,14 @@ int main(int argc, char * argv[]) {
 }
 ~~~
 
+> __Advanced Topic__
+> 
+> The first parameter _argc_ is the number of space delimited command line arguments.
+> The second parameter _argv_ is a sequence of pointers to strings representing the command line arguments.
+> This sequence is numbered starting from 0.  The string in position 0 is accessed as `argv[0]`.
+
+__Instructions__
+
 Create a text file in your home directory named _echo.cpp_
 that contains the above source code. 
 You'll need a text editor to do this.
@@ -44,7 +52,7 @@ Compile the program with the following command.
 c++ echo.cpp -o myecho
 ~~~
 
-This generates an executable named _echo_ in your current directory.
+This generates an executable named _myecho_ in your current directory.
 Run this executable by entering its pathname in the file system as follows.
 
 ~~~
@@ -60,31 +68,11 @@ echo x x    # prints x x
 myecho x x  # prints x
 ~~~
 
-__Exercise__
+__Advanced Exercise__
 
 As an exercise in _for_ loops and arrays,
 write a program that fully implements the echo command.
-
-## Command line arguments
-
-C++ programs can access the arguments provided to it when executed.
-The following program displays the first argument provided to it.
-
-~~~
-#include <iostream>
-
-using namespace std;
-
-int main(int argc, char * argv[]) {
-        cout << argv[1] << endl;
-}
-~~~
-
-The command named _echo_ displays its arguments.
-
-__Suggested Problem:__ Implement a version of the _echo_ command.
-
-You will have the tools to do this after completing [[Lab 5]] covering [[Arrays]].
+You will have the tools to do this after studying [[Arrays]] and completing [[Lab 5]].
 
 ## File system
 
