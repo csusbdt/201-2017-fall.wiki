@@ -68,11 +68,11 @@ echo x x    # prints x x
 myecho x x  # prints x
 ~~~
 
-__Advanced Exercise__
-
-As an exercise in _for_ loops and arrays,
-write a program that fully implements the echo command.
-You will have the tools to do this after studying [[Arrays]] and completing [[Lab 5]].
+> __Advanced Exercise__
+> 
+> As an exercise in _for_ loops and arrays,
+> write a program that fully implements the echo command.
+> You will have the tools to do this after studying [[Arrays]] and completing [[Lab 5]].
 
 ## File system
 
