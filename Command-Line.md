@@ -60,6 +60,11 @@ echo x x    # prints x x
 myecho x x  # prints x
 ~~~
 
+__Exercise__
+
+As an exercise in _for_ loops and arrays,
+write a program that fully implements the echo command.
+
 ## Command line arguments
 
 C++ programs can access the arguments provided to it when executed.
