@@ -74,4 +74,4 @@ Implement a function that increases the value of an integer passed into it by 1.
 void addOne(int & k);
 ~~~
 
-Write test code with assertions to verify that you implemented the function correctly.  Unlike the previous exercise, you can not call the addOne function with a constant because the function's argument is a reference.
+Write test code to verify that you implemented the function correctly.  Unlike the previous exercise, you can not call the addOne function with a constant because the function's argument is a reference.
