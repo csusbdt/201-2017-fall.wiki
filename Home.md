@@ -13,7 +13,7 @@
 |     4   | Oct 13      | [[Functions]]<br>[[Code Styling]]<br>[[Scope]]       | [[Lab 4]] (70 points)          |
 |     5   | Oct 20      | [[Arrays]]                                           | [[Lab 5]] (60 points)          |
 |     6   | Oct 27      | [[Searching]]<br>[[Sorting]]                         | [[Lab 6]] (70 points)          |
-|     7   | Nov 3       | MIDTERM (25%)<br>[[Vectors]]                         | Meet in JB 140<br>3:00 - 3:50 PM |
+|     7   | Nov 3       | MIDTERM (25%)<br>[[Vectors]]                         | Meet in JB 140<br>2:00 - 3:50 PM |
 |         | Nov 10      | HOLIDAY                                              |                                |
 |     8   | Nov 12      | Lab 7 Due by Noon                                    | [[Lab 7]] (50 points)          |
 |     9   | Nov 17      | [[Classes]]                                          | [[Lab 8]] (50 points)          |
