@@ -15,7 +15,7 @@
 |     6   | Oct 27      | [[Searching]]<br>[[Sorting]]                         | [[Lab 6]] (70 points)          |
 |     7   | Nov 3       | MIDTERM (25%)<br>[[Vectors]]                         | Meet in JB 140<br>2:00 - 3:50 PM |
 |         | Nov 10      | HOLIDAY                                              |                                |
-|         | Nov 12      | Lab 7 Due by Noon                                    | [[Lab 7]] (50 points)          |
+|         | Nov 12      | Sunday                                               | [[Lab 7]] (50 points)<br>Lab 7 Due by Noon |
 |     8   | Nov 17      | [[Classes]]                                          | [[Lab 8]] (50 points)          |
 |         | Nov 24      | HOLIDAY                                              |                                |
 |     9   | Dec 1       | REVIEW                                               | Makeup Lab                     |
