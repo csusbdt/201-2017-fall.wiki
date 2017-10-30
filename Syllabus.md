@@ -114,6 +114,8 @@ Extra Credit: 5%       <br>
 | 60 - 63  | D-    |
 | 0 - 59   | F     |
 
+For current scores for assignments and exam, see the [course grade sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vTDhFkVJZlLFjhgAZ--OStisrkba_rSTsH5uHPm_VgEOXwmcHYWQ5WiyOIjpdSRirmggp9NbBtiN74F/pubhtml?gid=1952620857&single=true).
+
 ## Learning Outcomes
 
 This course is designed to contribute to the following learning outcomes.
