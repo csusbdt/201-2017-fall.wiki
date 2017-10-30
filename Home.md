@@ -3,6 +3,7 @@
 * Read material for meeting 3 prior to meeting 3.
 * Attendance in lectures and labs is required. Classwork done in lectures counts for 10% of grade.
 * [[Screen]]
+* [Course Grade Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vTDhFkVJZlLFjhgAZ--OStisrkba_rSTsH5uHPm_VgEOXwmcHYWQ5WiyOIjpdSRirmggp9NbBtiN74F/pubhtml?gid=1952620857&single=true)
 
 
 | Meeting |    Date     |                Reading/Lecture                       |      Lab Activities/ Quizes    | 
