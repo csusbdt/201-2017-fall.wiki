@@ -110,6 +110,8 @@ int main () {
 }
 ~~~
 
+Study the above sample code and make sure you understand each line of code.
+
 The type _char_ is a primitive type; it represents a single byte that can be treated as a character (letter, number, punctuation).  Strings are made up of sequences of chars.
 
 Character literals are demarcated with apostrophes.
