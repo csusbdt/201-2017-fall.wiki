@@ -18,6 +18,6 @@
 |         | Nov 10      | HOLIDAY                                              |                                |
 |     8   | Nov 17      | [[Classes]]                                          | [[Lab 8]] (50 points)          |
 |         | Nov 24      | HOLIDAY                                              |                                |
-|     9   | Dec 1       | REVIEW                                               | Makeup Lab                     |
+|     9   | Dec 1       | Quiz 2 and review for final                          | Makeup Lab                     |
 |    10   | Dec 4 (Mon) | Office Hours                                         |                                |
 |    11   | Dec 8       | FINAL EXAMINATION (40%)                              |                                |
