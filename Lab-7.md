@@ -13,7 +13,7 @@ Provide an implementation of the _appendVector_ function whose declaration is sh
 void appendVector(vector<int> & v, const vector<int> & w);
 ~~~
 
-## Exercise 4: Prime factors (10 points)
+## Exercise 3: Prime factors (10 points)
 
 Implement a function that takes an integer as its sole argument and returns a vector containing the prime factors of that number.  For example, if you pass in 100, then function returns the vector _(2, 2, 5, 5)_.  The function signature should look like the following.
 
@@ -21,6 +21,6 @@ Implement a function that takes an integer as its sole argument and returns a ve
 vector<int> factor(int n)
 ~~~
 
-## Exercise 5: Vector insertion (10 points)
+## Exercise 4: Vector insertion (10 points)
 
 Suppose a vector _v_ contains a sequence of integers ordered from lowest to highest. For example, _v_ might contain the values 3, 6, 7, 12. Write a function called insert that takes this vector _v_ as a first argument and an integer _k_ as the second argument. The function inserts _k_ into the vector so that it preserves the order of elements. For example, if _v_ were (3, 6, 7, 12) and _k_ were 5, then after calling the function, _v_ would be (3, 5, 6, 7, 12). In your implementation of insert, do not use the insert function of the vector class (v.insert).
