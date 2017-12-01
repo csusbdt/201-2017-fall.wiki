@@ -84,7 +84,7 @@ Use the following code for your main function.
 
 int main() {
         srand(time(0));
-        const int N = 1000;
+        const int N = 100;
         vector<Number> v;
         for (int i = 0; i < N; ++i) {
                 int r;
