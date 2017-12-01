@@ -91,7 +91,7 @@ int main() {
                 do { r = rand(); } while (r < 2); // Make sure r is not 0 or 1.
                 v.push_back(Number(r));
         }
-        cout    << "The percentage of primes in [2, " << INT_MAX << "] is "
+        cout    << "The percentage of primes in [2, " << RAND_MAX << "] is "
                 << countPrimes(v) / (double) N 
                 << endl;
 }
