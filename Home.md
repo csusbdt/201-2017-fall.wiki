@@ -20,4 +20,4 @@
 |         | Nov 24      | HOLIDAY                                              |                                |
 |     9   | Dec 1       | Quiz 2 and review for final                          | Makeup Lab                     |
 |    10   | Dec 4 (Mon) | Office Hours                                         |                                |
-|    11   | Dec 8       | FINAL EXAMINATION (40%)                              |                                |
+|    11   | Dec 8       | FINAL EXAMINATION (40%)                              | JB 140, 12:00 - 1:50           |
