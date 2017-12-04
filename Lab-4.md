@@ -56,6 +56,9 @@ Implement a function that determines if an integer is lucky. The function return
 bool isLucky(int n)
 ~~~
 
+Write a program that tests the function by prompting the user to enter an integer,
+calls the lucky function with the integer entered by the user,
+prints _lucky_ when the function returns true and prints _unlucky_ when the function returns false.
 
 ## Exercise 6: Pass by value (10 points)
 
