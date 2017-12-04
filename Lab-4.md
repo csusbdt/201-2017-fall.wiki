@@ -21,10 +21,9 @@ int randomBetween(int s, int e) {
 }
 ~~~
 
-
 ## Exercise 2: IsEven function (10 points)
 
-Write a function named _isEven_ that takes an integer argument _n_ and returns a boolean value.  Implement the function so that it returns _true_ when _n_ is even and _false_ when _n_ is odd.
+Write and test a function named _isEven_ that takes an integer argument _n_ and returns a boolean value.  Implement the function so that it returns _true_ when _n_ is even and _false_ when _n_ is odd.
 
 Write a program that calls the isEven function to test it.
 
